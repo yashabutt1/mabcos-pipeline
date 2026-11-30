@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* OPPORTUNITY CARD — deliberately its OWN theme (emerald/teal, board-style) so it
+     stands apart from the navy/gold feed cards while staying professional. */
+  :root{
+    --bg0:#06241d; --bg1:#072a21; --bg2:#04170f;
+    --emer:#34E0A1; --emer2:#79F2C4; --mint:#BFF4DE;
+    --ink:#EAFBF3; --muted:#9FC9BA; --panel:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{font-family:'Inter',sans-serif;color:var(--ink);position:relative;
+    background:radial-gradient(1100px 680px at 84% -10%, #0f5a43 0%, rgba(15,90,67,0) 58%),
+               radial-gradient(900px 600px at -10% 110%, #0b3d2e 0%, rgba(11,61,46,0) 55%),
+               linear-gradient(158deg,var(--bg1) 0%,var(--bg0) 46%,var(--bg2) 100%);}
+  .tex{position:absolute;inset:0;opacity:.08;background-image:
+     radial-gradient(circle at 20% 30%, var(--emer) 1.5px, transparent 1.6px),
+     radial-gradient(circle at 74% 66%, var(--mint) 1.4px, transparent 1.5px);
+     background-size:52px 52px,70px 70px;}
+  /* thin emerald edge frame = "noticeboard" feel */
+  .edge{position:absolute;inset:26px;border:2px solid rgba(52,224,161,.22);border-radius:30px;pointer-events:none}
+  .frame{position:absolute;inset:0;padding:74px 72px;display:flex;flex-direction:column}
+  .top{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:16px}
+  .logobadge{width:64px;height:64px;border-radius:15px;background:#fff;display:flex;align-items:center;justify-content:center;padding:8px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+  .logobadge img{width:100%;height:100%;object-fit:contain}
+  .wordmark{font-family:'Space Grotesk';font-weight:700;font-size:33px;letter-spacing:1px;color:#fff}
+  .wordmark span{color:var(--emer)}
+  .status{display:inline-flex;align-items:center;gap:12px;font-family:'Space Grotesk';font-weight:700;
+     font-size:19px;letter-spacing:1.5px;text-transform:uppercase;color:#06241d;
+     background:linear-gradient(180deg,var(--emer2),var(--emer));padding:12px 22px;border-radius:999px;white-space:nowrap;
+     box-shadow:0 10px 26px rgba(52,224,161,.3)}
+  .status .dot{width:13px;height:13px;border-radius:50%;background:#06241d;box-shadow:0 0 0 4px rgba(6,36,29,.25)}
+  .tagrow{display:flex;align-items:center;gap:16px;margin-top:52px}
+  .tag{font-family:'Space Grotesk';font-weight:700;font-size:21px;letter-spacing:2px;text-transform:uppercase;
+     color:var(--emer);border:1.5px solid rgba(52,224,161,.5);border-radius:999px;padding:9px 20px;white-space:nowrap}
+  .tagline{height:2px;flex:1;background:linear-gradient(90deg,rgba(52,224,161,.55),rgba(52,224,161,0))}
+  h1{font-family:'Space Grotesk';font-weight:700;line-height:1.05;margin-top:24px;color:#fff;letter-spacing:-1px;
+     font-size:{{ title_size or 64 }}px}
+  .lede{margin-top:24px;font-size:31px;line-height:1.5;color:var(--mint);font-weight:400;max-width:930px}
+  .lede b{color:#fff;font-weight:600}
+  /* meta grid */
+  .meta{margin-top:40px;display:flex;flex-direction:column;gap:16px}
+  .mrow{display:flex;align-items:center;gap:20px;background:var(--panel);border:1.5px solid var(--line);
+     border-radius:18px;padding:20px 24px}
+  .mrow .mi{width:58px;height:58px;border-radius:14px;background:rgba(52,224,161,.12);
+     border:1.5px solid rgba(52,224,161,.3);display:flex;align-items:center;justify-content:center;font-size:30px;flex:none}
+  .mrow .ml{color:var(--muted);width:188px;font-weight:600;font-size:25px;text-transform:uppercase;letter-spacing:1px}
+  .mrow .mv{color:#fff;font-weight:600;font-size:30px;flex:1}
+  .mrow .mv b{color:var(--emer)}
+  /* the deadline row is the loud one */
+  .mrow.dl{background:linear-gradient(180deg,rgba(52,224,161,.16),rgba(52,224,161,.06));border-color:rgba(52,224,161,.5)}
+  .mrow.dl .mi{background:linear-gradient(180deg,var(--emer2),var(--emer));border-color:transparent}
+  .mrow.dl .ml{color:var(--emer2)}
+  .mrow.dl .mv{color:var(--emer);font-family:'Space Grotesk';font-weight:700}
+  .callout{margin-top:30px;background:rgba(52,224,161,.08);border-left:5px solid var(--emer);
+     border-radius:0 16px 16px 0;padding:24px 30px;font-size:27px;line-height:1.45;color:var(--ink)}
+  .callout b{color:var(--emer2)}
+  .linkchip{margin-top:26px;display:inline-flex;align-items:center;gap:12px;align-self:flex-start;
+     background:var(--panel);border:1.5px solid rgba(52,224,161,.4);border-radius:999px;padding:16px 26px;
+     font-size:25px;color:var(--emer);font-weight:600;font-family:'Space Grotesk'}
+  .spacer{flex:1}
+  .foot{display:flex;align-items:flex-end;justify-content:space-between;border-top:1.5px solid var(--line);padding-top:26px;margin-top:30px}
+  .handle{font-family:'Space Grotesk';font-weight:600;font-size:26px;color:#fff}
+  .handle span{display:block;color:var(--muted);font-weight:400;font-size:22px;margin-top:4px}
+  .cta{display:inline-flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-size:26px;color:#06241d;font-weight:700;
+     background:linear-gradient(180deg,var(--emer2),var(--emer));padding:14px 26px;border-radius:999px;white-space:nowrap;
+     box-shadow:0 10px 26px rgba(52,224,161,.28)}
+</style></head>
+<body>
+  <div class="tex"></div>
+  <div class="edge"></div>
+  <div class="frame">
+    <div class="top">
+      <div class="brand">
+        {% if logo_uri %}<div class="logobadge"><img src="{{ logo_uri }}" alt=""></div>{% endif %}
+        <div class="wordmark">MAB<span>COS</span></div>
+      </div>
+      <div class="status"><span class="dot"></span>{{ status or 'Applications Open' }}</div>
+    </div>
+
+    <div class="tagrow">
+      <div class="tag">{{ kicker or 'Opportunity' }}</div>
+      <div class="tagline"></div>
+    </div>
+    <h1>{{ title }}</h1>
+    {% if lede %}<p class="lede">{{ lede|safe }}</p>{% endif %}
+
+    {% if meta %}<div class="meta">
+      {% for m in meta %}<div class="mrow {{ 'dl' if (m.label|lower) == 'deadline' else '' }}">
+        <div class="mi">{{ m.icon }}</div><div class="ml">{{ m.label }}</div><div class="mv">{{ m.value|safe }}</div>
+      </div>{% endfor %}
+    </div>{% endif %}
+
+    {% if callout %}<div class="callout">{{ callout|safe }}</div>{% endif %}
+    {% if linkchip %}<div class="linkchip">🔗 {{ linkchip }}</div>{% endif %}
+
+    <div class="spacer"></div>
+    <div class="foot">
+      <div class="handle">@innovationthroughbiotech<span>{{ footer_sub or 'Opportunities for biotech students' }}</span></div>
+      <div class="cta">{{ cta or 'Apply now' }} →</div>
+    </div>
+  </div>
+</body></html>

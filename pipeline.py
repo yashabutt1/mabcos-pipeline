@@ -139,7 +139,19 @@ def _build_reels(day_dir: Path, recent=None):
     import fetch_music
     import compose_video
     (day_dir / "reels").mkdir(parents=True, exist_ok=True)
-    hooks = content.pick_reel_hooks(min(n, len(content.REEL_HOOKS)), recent)
+    # Prefer a FRESH reel built from a real current headline (biotech news feeds), so
+    # reels stop cycling the same evergreen facts; fill any remaining slots from the
+    # (now much larger) evergreen hook pool. Both carry topic-matched clip queries.
+    hooks = []
+    try:
+        nh = content.news_reel_hook(recent)
+        if nh:
+            hooks.append(nh)
+            print(f"· reel: grounded on a live headline — '{nh['hook']}'")
+    except Exception as exc:
+        print(f"  news reel hook failed ({exc}); using evergreen pool")
+    if len(hooks) < n:
+        hooks += content.pick_reel_hooks(min(n - len(hooks), len(content.REEL_HOOKS)), recent)
     reels, alerts = [], []
     CLIPS_PER_REEL = 3
     for i, hook in enumerate(hooks, 1):
@@ -163,7 +175,10 @@ def _build_reels(day_dir: Path, recent=None):
         except Exception as exc:
             print(f"  reel compose failed ({exc}); skipping")
             continue
-        cap = content.reel_caption(hook)   # substantive, advanced caption (Gemini)
+        # A grounded (news) hook already has a substantive caption WITH the source link —
+        # don't regenerate it (that wastes a Gemini call and drops the link). Evergreen
+        # hooks get the Gemini caption upgrade.
+        cap = hook["caption"] if hook.get("grounded") else content.reel_caption(hook)
         if music:
             try:
                 cap += "\n\n" + fetch_music.credit_line(os.path.basename(music))
@@ -177,6 +192,30 @@ def _build_reels(day_dir: Path, recent=None):
         else:
             alerts.append("⚠️ Reels did not render this batch (clip/encode issue). Check cron.log.")
     return reels, alerts
+
+
+def _opportunity_post(day_dir: Path, recent, idx: int) -> dict | None:
+    """One opportunity post on its OWN distinct emerald 'noticeboard' theme
+    (content.opportunity: a real grounded opportunity, or the recurring-opportunity
+    local bank). Rendered as a normal card so it rides the existing Telegram → Facebook
+    → Instagram path with no queue changes. Appears every run so opportunities are
+    actually visible, not buried ~1x/week in a generic card."""
+    if getattr(config, "OPPORTUNITY_POSTS_PER_RUN", 1) < 1:
+        return None
+    try:
+        r = content.opportunity(recent)
+    except Exception as exc:
+        print(f"  opportunity build failed ({exc}); using local bank")
+        r = fallbacks.pick("opportune", recent)
+    if not quality.check(r)[0]:
+        print("  opportunity failed quality; using local bank")
+        r = fallbacks.pick("opportune", recent)
+    print(f"· rendering opportunity ({r.get('template')})…")
+    try:
+        return _render_card(r, day_dir, idx)
+    except Exception as exc:
+        print(f"  opportunity render failed ({exc}); skipping")
+        return None
 
 
 def build_review_html(day_dir: Path, cards_out: list[dict], products: list[dict]):
@@ -213,6 +252,11 @@ def generate_batch(offset: int = 0) -> Path:
             continue
         print(f"· rendering {r.get('kind')} ({r.get('template')})…")
         cards_out.append(_render_card(r, day_dir, len(cards_out) + 1))
+
+    # A dedicated, distinctly-themed opportunity post every run.
+    opp = _opportunity_post(day_dir, recent, len(cards_out) + 1)
+    if opp:
+        cards_out.append(opp)
 
     reels, alerts = _build_reels(day_dir, recent)
     reels = [x for x in reels if quality.reel_ok(x)]

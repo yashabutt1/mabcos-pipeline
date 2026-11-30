@@ -74,6 +74,7 @@ VIDEO_REELS_PER_RUN = 1        # finished video reels (-> ~3/day, the growth eng
 PRODUCT_POSTS_PER_RUN = 1      # Amazon affiliate product recommendations (gated to 1/day)
 ENGAGEMENT_POSTS_PER_RUN = 1   # interactive "comment below" posts (-> ~2/day)
 REFLECTION_POSTS_PER_RUN = 1   # long-form essay around a famous science quote (-> ~2/day)
+OPPORTUNITY_POSTS_PER_RUN = 1  # dedicated scholarship/fellowship/competition post, own emerald theme
 
 # ---------------------------------------------------------------------------
 # Amazon Associates (manual-link mode — no PA-API)

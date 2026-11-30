@@ -237,16 +237,30 @@ Respond ONLY as JSON:
   "tip":"one practical sentence on why to apply",
   "fb_hook":"caption hook","fb_body":"caption body","hashtags":["6-9"]}}"""
     d = _json(_gen(prompt, grounded=True, temp=0.3))
-    data = {"series": "Bio · Opportune", "kicker": d.get("kicker"),
-            "title": d["title"], "title_size": 58, "lede": d.get("lede"),
+    data = {"status": "Applications Open", "kicker": d.get("kicker") or "Opportunity",
+            "title": d["title"], "title_size": 56, "lede": d.get("lede"),
             "meta": d.get("meta", []), "linkchip": d.get("link_display"),
-            "callout": d.get("tip"), "callout_tone": "gold",
-            "footer_sub": "Deadline inside"}
+            "callout": d.get("tip"), "cta": "Apply now",
+            "footer_sub": "Opportunities for biotech students"}
     url = d.get("url", "")
     cap_body = (d.get("fb_body", "") + (f"\n\n🔗 {url}" if url else "")).strip()
-    return {"template": "card.html.j2", "data": data, "kind": "opportune",
+    return {"template": "card_opportunity.html.j2", "data": data, "kind": "opportune",
             "caption": _caption(d.get("fb_hook", d["title"]), cap_body,
                                  d.get("hashtags", [])), "url": url}
+
+
+def opportunity(recent=None) -> dict:
+    """ONE opportunity post, on its own distinct emerald 'noticeboard' theme. Grounded
+    (Google Search for a real, currently-open opportunity) with a solid evergreen local
+    bank fallback so this slot never ships empty or dull."""
+    try:
+        r = gen_opportune()
+        # A grounded opportunity with no real deadline/link isn't worth a dedicated slot.
+        if r and r.get("data", {}).get("title"):
+            return r
+    except Exception as exc:
+        print(f"  grounded opportunity failed ({exc}); using local opportunity bank")
+    return fallbacks.pick("opportune", recent)
 
 
 def gen_paper() -> dict:
@@ -652,8 +666,11 @@ _EVERGREEN_POOL = ["education", "business", "didyouknow",
                    "interactive", "interactive", "opinion", "opinion"]
 # "sciencenews" (real headlines from Nature/GEN/IEEE/ScienceDaily/Harvard) is weighted
 # high — it's the most credible, current, source-linked pillar.
+# NOTE: "opportune" is deliberately NOT here — opportunity posts now get their own
+# dedicated slot + distinct emerald theme (see content.opportunity / pipeline._opportunity_post),
+# so they appear every run instead of surfacing ~1x/week in a generic card.
 _CURRENT_POOL = ["sciencenews", "sciencenews", "sciencenews", "event", "event", "job",
-                 "paper", "tech", "tutorial", "success", "opportune"]
+                 "paper", "tech", "tutorial", "success"]
 
 
 def build_batch(seed: str = "", recent=None, n_cards: int = None) -> list[dict]:
@@ -735,9 +752,68 @@ Respond ONLY as JSON: {{"fb_hook":"scroll-stopping first line, no emoji",
         return hook["caption"]
 
 
+def news_reel_hook(recent=None) -> dict | None:
+    """Build ONE reel hook from a REAL, current headline (the biotech news feeds the
+    page is sourced from) so reels stay fresh instead of cycling the same evergreen
+    facts. Gemini compresses the story into a punchy on-screen line and — crucially —
+    3-5 SPECIFIC stock-video queries so the background footage actually matches the
+    topic. Returns a hook dict like the local pool, or None to fall back to it."""
+    try:
+        import news_sources
+        items = news_sources.fetch_items(max_per_feed=6)
+    except Exception as exc:
+        print(f"  news reel: feed fetch failed ({exc})")
+        return None
+    if not items:
+        return None
+    avoid = {fallbacks._norm(x) for x in (recent or [])}
+    fresh = [it for it in items if fallbacks._norm(it["title"]) not in avoid] or items
+    _random.shuffle(fresh)
+    it = fresh[0]
+    prompt = f"""{VOICE}
+{ACCURACY}
+Turn this REAL biotech news item into a SHORT vertical reel.
+Headline: "{it['title']}"
+Summary: "{it.get('summary','')}"
+Source: {it.get('source','')}
+Respond ONLY as JSON:
+{{"pill":"2-3 word category e.g. 'New Research'",
+  "line":"the scroll-stopping on-screen line, MAX 9 words, TRUE to the story; you may wrap ONE key word in <span class='hl'>like this</span>",
+  "sub":"one supporting line, max 12 words",
+  "queries":["3-5 SPECIFIC, visually concrete stock-video search phrases that MATCH this story's subject (e.g. 'crispr gene editing animation', 'cancer cells microscope') — NOT generic 'laboratory'"],
+  "fb_hook":"caption first line, no emoji","fb_body":"2-3 substantive paragraphs teaching the real science, ending with one easy question","hashtags":["3-5 tags"]}}
+Do not overstate or invent; if the headline is thin, teach the underlying science accurately."""
+    try:
+        d = _json(_gen(prompt, grounded=False, temp=0.5))
+        line = _clean_hook(str(d.get("line", "")).strip())
+        queries = [q for q in (d.get("queries") or []) if isinstance(q, str) and q.strip()]
+        if not line or len(queries) < 2:
+            return None
+        body = str(d.get("fb_body", "")).strip()
+        link = it.get("link", "")
+        cap_body = (body + (f"\n\n🔗 {link}" if link else "")).strip()
+        caption = (_caption(d.get("fb_hook", line), cap_body, d.get("hashtags", []),
+                            cta=_random.choice(_ACTION_CTAS))
+                   if body else None)
+        return {
+            "pill": str(d.get("pill", "News"))[:22],
+            "hook": line,
+            "sub": str(d.get("sub", it.get("source", "")))[:120],
+            "queries": queries[:5],
+            "grounded": True,   # caption below is already substantive + carries the source link
+            "caption": caption or _caption(line, (it.get("summary", "") +
+                       (f"\n\n🔗 {link}" if link else "")).strip() or line,
+                       ["biotechnology", "science", "research"]),
+        }
+    except Exception as exc:
+        print(f"  news reel: generation failed ({exc})")
+        return None
+
+
 # ---------------------------------------------------------------------------
 # Reel hooks — punchy, TRUE one-liners for the branded video overlay. Local (no
-# API call), so reels cost nothing against the Gemini quota.
+# API call), so reels cost nothing against the Gemini quota. The news_reel_hook()
+# above adds fresh, current reels on top of this evergreen pool.
 # ---------------------------------------------------------------------------
 REEL_HOOKS = [
     {"pill": "Did You Know", "hook": "Your DNA is <span class='hl'>2 metres</span> long.",
@@ -860,4 +936,88 @@ REEL_HOOKS = [
      "caption": _caption("Your mind is biochemistry in motion 🧠",
                          "Neurotransmitters turn chemistry into thought. Follow for more.",
                          ["neuroscience", "biochemistry", "brain", "biology", "science"])},
+    {"pill": "Genomics", "hook": "99.9% of your DNA is <span class='hl'>identical</span> to a stranger's.",
+     "sub": "Everything that makes you you hides in the other 0.1%.",
+     "queries": ["dna sequence comparison screen", "genome data visualization", "human dna render blue", "population genetics map", "dna letters scrolling"],
+     "caption": _caption("You're 99.9% genetically identical to everyone else 🧬",
+                         "That tiny 0.1% holds all human variation — the heart of personalized medicine. Follow for more.",
+                         ["genomics", "dna", "genetics", "personalizedmedicine", "biotechnology"])},
+    {"pill": "Immunology", "hook": "<span class='hl'>CAR-T</span> reprograms your own cells to hunt cancer.",
+     "sub": "A living drug built from a patient's T-cells.",
+     "queries": ["t cell attacking cancer animation", "immune cell microscope", "car t cell therapy render", "cancer cells 3d", "immunotherapy laboratory"],
+     "caption": _caption("Your own cells, re-engineered to fight cancer 🛡️",
+                         "CAR-T therapy edits a patient's T-cells to recognize tumors — a living medicine. Follow for the science.",
+                         ["cart", "immunotherapy", "cancer", "biotechnology", "celltherapy"])},
+    {"pill": "New Tech", "hook": "A whole genome now sequences in <span class='hl'>hours</span>.",
+     "sub": "Nanopore readers thread DNA through a molecular hole.",
+     "queries": ["dna nanopore sequencing animation", "portable dna sequencer device", "dna strand threading render", "genomics lab equipment", "dna data stream screen"],
+     "caption": _caption("Reading a genome used to take years — now it's hours ⚡🧬",
+                         "Nanopore sequencing reads DNA in real time by passing it through a tiny pore. Follow for more.",
+                         ["nanopore", "sequencing", "genomics", "biotechnology", "dna"])},
+    {"pill": "Synthetic Biology", "hook": "Scientists stored a <span class='hl'>movie</span> inside living DNA.",
+     "sub": "DNA is the densest data-storage medium we know.",
+     "queries": ["dna data storage render", "glowing dna helix abstract", "data code binary blue", "molecular data visualization", "futuristic dna technology"],
+     "caption": _caption("DNA can store data — a whole movie fit inside living cells 🎬🧬",
+                         "One gram of DNA could hold ~215 million GB. Biology is becoming a storage technology. Follow for more.",
+                         ["syntheticbiology", "dnastorage", "biotechnology", "data", "science"])},
+    {"pill": "Microbiology", "hook": "A spoonful of soil holds <span class='hl'>billions</span> of microbes.",
+     "sub": "Most have never been grown in a lab — or named.",
+     "queries": ["soil microorganisms microscope", "bacteria colony petri dish", "microbiome visualization", "soil sample laboratory", "microbes fluorescent microscope"],
+     "caption": _caption("The most unexplored world is under your feet 🦠🌱",
+                         "Soil microbiomes are a frontier for new antibiotics and enzymes. Follow for more.",
+                         ["microbiology", "microbiome", "soil", "biotechnology", "science"])},
+    {"pill": "Biotech", "hook": "This leather was <span class='hl'>grown</span>, not farmed.",
+     "sub": "Engineered microbes and fungi now make real materials.",
+     "queries": ["mycelium material lab", "lab grown material render", "biotech manufacturing clean", "fungi culture laboratory", "sustainable biomaterial"],
+     "caption": _caption("Leather, silk and plastic — grown by microbes 🧫",
+                         "Biofabrication is building sustainable materials from living cells. Follow for the science behind it.",
+                         ["biotechnology", "biomaterials", "sustainability", "syntheticbiology", "science"])},
+    {"pill": "Genetics", "hook": "<span class='hl'>Epigenetics</span>: your genes have an on/off switch.",
+     "sub": "Lifestyle and environment can flip them — without changing DNA.",
+     "queries": ["dna methylation animation", "chromatin 3d render", "epigenetics molecular render", "dna wrapping histone", "gene expression visualization"],
+     "caption": _caption("Your DNA isn't your destiny — epigenetics flips the switches 🔛🧬",
+                         "Chemical tags turn genes on and off without altering the code itself. Follow for more.",
+                         ["epigenetics", "genetics", "dna", "biology", "biotechnology"])},
+    {"pill": "Bioinformatics", "hook": "One experiment can generate a <span class='hl'>terabyte</span> of data.",
+     "sub": "The bottleneck in biology is no longer the lab — it's the analysis.",
+     "queries": ["bioinformatics code screen", "genomic data visualization", "computational biology dashboard", "server data center blue", "scientist analyzing data screen"],
+     "caption": _caption("Modern biology drowns in data — bioinformatics is the lifeline 💻🧬",
+                         "Sequencing and imaging produce terabytes; the skill in demand is turning it into insight. Follow for more.",
+                         ["bioinformatics", "datascience", "genomics", "biotechnology", "python"])},
+    {"pill": "New Tech", "hook": "A base editor can fix <span class='hl'>one letter</span> of DNA.",
+     "sub": "Next-gen CRISPR rewrites a single base — no cut needed.",
+     "queries": ["crispr base editing animation", "dna single base render", "gene editing laboratory", "dna molecule glowing closeup", "molecular biology 3d"],
+     "caption": _caption("Beyond CRISPR: editing a single letter of the genome ✏️🧬",
+                         "Base and prime editors correct point mutations without breaking the DNA strand. Follow for more.",
+                         ["baseediting", "crispr", "geneediting", "biotechnology", "genetics"])},
+    {"pill": "Did You Know", "hook": "Tardigrades can survive the <span class='hl'>vacuum of space</span>.",
+     "sub": "Their secret proteins are inspiring new ways to preserve medicine.",
+     "queries": ["tardigrade microscope", "microorganism water bear", "extremophile microscope", "cryopreservation laboratory", "protein structure render"],
+     "caption": _caption("The toughest animal on Earth is microscopic 🐻💧",
+                         "Tardigrade 'survival proteins' may one day stabilize vaccines without refrigeration. Follow for more.",
+                         ["tardigrade", "biology", "extremophile", "biotechnology", "science"])},
+    {"pill": "Biochemistry", "hook": "Your body replaces <span class='hl'>330 billion</span> cells a day.",
+     "sub": "You are, quite literally, a work in constant progress.",
+     "queries": ["cell division animation", "cells dividing microscope", "mitosis 3d render", "human cells fluorescent", "biology cellular render"],
+     "caption": _caption("You rebuild billions of cells every single day 🔬",
+                         "Cell turnover is a staggering feat of coordinated biochemistry. Follow for more.",
+                         ["cellbiology", "biochemistry", "biology", "humanbody", "science"])},
+    {"pill": "Microbiology", "hook": "<span class='hl'>Phages</span> are viruses that hunt bacteria.",
+     "sub": "An old idea making a comeback against superbugs.",
+     "queries": ["bacteriophage 3d render", "phage attacking bacteria animation", "virus structure microscope", "bacteria microscope closeup", "molecular virus model"],
+     "caption": _caption("The enemy of your enemy: viruses that kill bacteria 🦠⚔️",
+                         "Phage therapy is being revived to fight antibiotic-resistant infections. Follow for more.",
+                         ["bacteriophage", "phagetherapy", "microbiology", "antibioticresistance", "biotechnology"])},
+    {"pill": "Genomics", "hook": "We've only mapped a fraction of <span class='hl'>Earth's genomes</span>.",
+     "sub": "Most species on the planet have never been sequenced.",
+     "queries": ["biodiversity nature macro", "dna sequencing data screen", "rainforest biology", "genome map visualization", "species dna research lab"],
+     "caption": _caption("Most of life on Earth is genetically unexplored 🌍🧬",
+                         "Global sequencing projects are racing to catalog biodiversity before it's lost. Follow for more.",
+                         ["genomics", "biodiversity", "sequencing", "biology", "biotechnology"])},
+    {"pill": "New Tech", "hook": "Lab-grown <span class='hl'>organoids</span> mimic real organs.",
+     "sub": "Tiny tissue models that could replace some animal testing.",
+     "queries": ["organoid microscope", "cell culture laboratory", "stem cells dividing render", "tissue engineering lab", "microscope cells fluorescent"],
+     "caption": _caption("Scientists grow mini-organs in a dish 🧫",
+                         "Organoids model disease and drug response using real human cells. Follow for more.",
+                         ["organoids", "stemcells", "biotechnology", "research", "biology"])},
 ]

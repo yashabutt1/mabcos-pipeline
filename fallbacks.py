@@ -121,18 +121,58 @@ _DIDYOUKNOW = [
                      ["dna", "cellbiology", "biology", "sciencefacts", "biochemistry", "biotechnology"])},
 ]
 
-_OPPORTUNE = [  # evergreen, always-true "how to find opportunities" cards
-    {"template": "card.html.j2", "kind": "opportune", "data": {
-        "series": "Bio · Opportune", "kicker": "Scholarships · Where to look",
-        "title": "5 places to find biotech scholarships", "title_size": 56,
-        "lede": "Funded study and research abroad is more reachable than most students think. Start here:",
-        "blocks": [{"head": "🎓 Fully-funded degrees", "body": "<b>DAAD</b> (Germany), <b>Erasmus Mundus</b> (EU), <b>Chevening</b> (UK), <b>Fulbright</b> (US)."},
-                   {"head": "🔬 Research & travel", "body": "<b>ISCB</b> and <b>Keystone Symposia</b> travel awards; <b>EMBO</b> fellowships; society student grants.", "tone": "blue"}],
-        "callout": "Tip: follow each body directly and set a reminder <b>one month before</b> every deadline.",
-        "callout_tone": "gold", "footer_sub": "Save this for application season 🔖"},
-     "caption": _cap("Fully-funded science degrees abroad are more reachable than most students realize",
-                     "DAAD, Erasmus Mundus, Chevening, Fulbright, EMBO, ISCB travel awards — real, recurring, and open to students worldwide. Which are you aiming for? 👇",
-                     ["scholarships", "stem", "biotechnology", "studyabroad", "students", "opportunity"])},
+def _opp(status, kicker, title, lede, meta, tip, link, cta, cap_hook, cap_body, tags, size=56):
+    return {"template": "card_opportunity.html.j2", "kind": "opportune",
+            "data": {"status": status, "kicker": kicker, "title": title, "title_size": size,
+                     "lede": lede, "meta": meta, "callout": tip, "linkchip": link, "cta": cta,
+                     "footer_sub": "Opportunities for biotech students"},
+            "caption": _cap(cap_hook, cap_body + f"\n\n🔗 {link}", tags)}
+
+
+_OPPORTUNE = [  # real, RECURRING opportunities — framed deadline-safe (verify the live cycle)
+    _opp("Open Yearly", "Scholarship · Germany", "DAAD: fully-funded study in Germany",
+         "Germany funds thousands of international master's and PhD students every year — tuition-free study plus a living stipend, strong in biotech and life sciences.",
+         [{"icon": "🎓", "label": "What", "value": "Master's & PhD, <b>fully funded</b>"},
+          {"icon": "🌍", "label": "Who", "value": "International students worldwide"},
+          {"icon": "⏳", "label": "Deadline", "value": "<b>Annual cycle — check daad.de</b>"}],
+         "Tip: start <b>6-9 months early</b> — you need referees and a research proposal.",
+         "daad.de", "See DAAD",
+         "Germany will fund your master's or PhD in biotech — tuition-free, with a living stipend",
+         "DAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? 👇",
+         ["daad", "scholarships", "studyabroad", "biotechnology", "students", "germany"]),
+
+    _opp("Teams Forming", "Competition · SynBio", "iGEM: the world synthetic biology contest",
+         "Student teams design real engineered-biology projects and present at the Grand Jamboree — one of the best things you can put on a biotech CV.",
+         [{"icon": "🧬", "label": "What", "value": "Synthetic biology project + jamboree"},
+          {"icon": "👥", "label": "Who", "value": "University (and some high-school) teams"},
+          {"icon": "⏳", "label": "Deadline", "value": "<b>Teams register each spring — igem.org</b>"}],
+         "Tip: no team at your university? <b>Start one</b> — that initiative itself impresses.",
+         "igem.org", "Explore iGEM",
+         "iGEM lets students build real synthetic-biology projects — and it's a standout on any CV",
+         "iGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? 👇",
+         ["igem", "syntheticbiology", "competition", "biotechnology", "students", "stem"]),
+
+    _opp("Open Yearly", "Fellowship · Research", "EMBO fellowships & practical courses",
+         "The European Molecular Biology Organization funds research visits, postdoctoral fellowships and hands-on lab courses across the molecular life sciences.",
+         [{"icon": "🔬", "label": "What", "value": "Fellowships + <b>practical lab courses</b>"},
+          {"icon": "🌍", "label": "Who", "value": "Life-science students & researchers"},
+          {"icon": "⏳", "label": "Deadline", "value": "<b>Rolling — see embo.org</b>"}],
+         "Tip: the <b>short practical courses</b> are a fast way to learn a technique and network.",
+         "embo.org", "Browse EMBO",
+         "EMBO funds research visits, fellowships and hands-on courses in molecular biology",
+         "EMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? 👇",
+         ["embo", "fellowship", "molecularbiology", "research", "biotechnology", "science"]),
+
+    _opp("Open Yearly", "Scholarship · Global", "Erasmus Mundus joint master's",
+         "Study a master's across two or more European universities, fully funded — with several programmes dedicated to biotech, bioinformatics and computational biology.",
+         [{"icon": "🎓", "label": "What", "value": "2-year master's, <b>fully funded</b>"},
+          {"icon": "🌍", "label": "Who", "value": "Students from any country"},
+          {"icon": "⏳", "label": "Deadline", "value": "<b>Usually Oct-Jan — check the catalogue</b>"}],
+         "Tip: search the official catalogue for <b>'bioinformatics'</b> — several EMJMs fit perfectly.",
+         "erasmus-mundus", "Find a programme",
+         "Erasmus Mundus will fund a master's across multiple European universities — including bioinformatics",
+         "Erasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? 👇",
+         ["erasmusmundus", "scholarship", "bioinformatics", "studyabroad", "students", "biotechnology"]),
 ]
 
 _PAPER = [  # evergreen landmark papers → opportunity
