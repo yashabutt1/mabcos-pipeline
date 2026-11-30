@@ -24,7 +24,13 @@ from google.genai import types
 import config
 import fallbacks
 
-_client = genai.Client() if os.getenv("GEMINI_API_KEY") else None
+# NOTE: Google-Search grounding (types.Tool(google_search=...)) is only available on the
+# v1beta API — the SDK's default v1 returns 400 "Search as tool is not enabled for api
+# version v1". Pin v1beta so ALL grounded pillars (live opportunities, papers, events,
+# jobs, science-news) actually use real current web results instead of silently falling
+# back to the local banks.
+_client = (genai.Client(http_options=types.HttpOptions(api_version="v1beta"))
+           if os.getenv("GEMINI_API_KEY") else None)
 
 ACCURACY = (
     "ACCURACY IS NON-NEGOTIABLE. Every fact, number, name, date, and link must be "
