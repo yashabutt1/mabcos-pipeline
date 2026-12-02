@@ -420,6 +420,21 @@
       "type": "reel",
       "caption": "When Boston Children's Hospital opened a prompt engineer role in 2023, an emergency medicine physician got the job.\n\nTranslating clinical workflows into structured inputs for large language models requires deep domain knowledge that standard software engineers often lack. Medical terminology, electronic health record (EHR) nuances, and diagnostic reasoning cannot be easily prompted without understanding the underlying pathophysiology and clinical risk.\n\nFor early-career scientists and clinicians, this crossover represents a growing career frontier: clinical informatics and AI engineering. Rather than replacing medical training, LLMs require clinical subject matter experts to design prompt architectures, mitigate hallucinations, and validate outputs against real-world patient data.\n\nHow can computational biologists and clinicians better collaborate to build safer healthcare AI models?\n\n\ud83d\udd17 https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai\n\nShare it with someone who'd find it useful.\n\n#ClinicalAI #HealthTech #PromptEngineering",
       "file_id": "BAACAgEAAxkDAAIBD2sPqp560DWlNtsTp2NRch689N3MAAJcCAACiaKARPB5310Wu5wdPQQ"
+    },
+    "2026-12-02-1250/card_1.png": {
+      "type": "card",
+      "caption": "Mesh Woven Into Heart Tissue Harvests Energy From Motion\n\nMedical implants like pacemakers and deep brain stimulators now rely on batteries that are bulky, stiff, and eventually need replacing. But what if these devices could be powered by the body itself? Researchers at the University of Massachusetts Amherst have now built an ultrathin, flexible mesh that can be integrated into living tissue and generate energy from its motion.Impla\n\nSource: IEEE Spectrum\n\ud83d\udd17 https://spectrum.ieee.org/medical-implant-energy-harvesting-mesh\n\n#biotechnology #science #research",
+      "file_id": "AgACAgEAAxkDAAIBEGsQFEHQEJXoEvhMoOtxPwWWViWnAAKPDGsbiaKARI3Ub8MaezH0AQADAgADdwADPQQ"
+    },
+    "2026-12-02-1250/card_2.png": {
+      "type": "card",
+      "caption": "Erasmus Mundus will fund a master's across multiple European universities \u2014 including bioinformatics\n\nErasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? \ud83d\udc47\n\n\ud83d\udd17 erasmus-mundus\n\nFollow @innovationthroughbiotech for more.\n\n#erasmusmundus #scholarship #bioinformatics",
+      "file_id": "AgACAgEAAxkDAAIBEWsQFEMuS9F3rqJqvS4O_B_Xj-CcAAKQDGsbiaKARBczE-VcEQi6AQADAgADdwADPQQ"
+    },
+    "2026-12-02-1250/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Targeted protein degradation is getting a precision upgrade by borrowing tools from viruses.\n\nTraditional PROTACs and molecular glues rely on hijacking cellular ubiquitin ligases, but they often struggle with delivery and selective tissue uptake. Recent work in *Nature* demonstrates a clever workaround: repurposing the specific membrane fusion and entry machinery of viruses to deliver protein degradation payloads directly into the cytosol of target cells.\n\nViruses have evolved highly efficient mechanisms to bind specific cell-surface receptors and merge their membranes with host cells, bypassing endosomal entrapment\u2014a major bottleneck for macromolecular therapeutics. By engineering these viral entry proteins to carry targeted degraders, researchers can achieve receptor-mediated uptake and cytosolic release with unprecedented selectivity.\n\nFor researchers working in drug discovery and bioinformatics, this approach bridges virology and targeted therapeutics, opening new avenues for drugging previously undruggable intracellular targets. How might this viral delivery strategy alter immunogenicity concerns in clinical translation?\n\n\ud83d\udd17 https://www.nature.com/articles/s41467-026-79968-7\n\n#Biotechnology #ProteinDegradation #DrugDiscovery",
+      "file_id": "BAACAgEAAxkDAAIBEmsQFEbEi0T1wK_fUIMO4izwky4zAALICAACiaKARCjEHIxIQeiUPQQ"
     }
   }
 }
