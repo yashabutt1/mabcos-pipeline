@@ -1,7 +1,5 @@
 {
   "titles": [
-    "Computational skills now outweigh wet-lab for entry-level biotech.",
-    "AI can now <span class='hl'>design proteins</span> that never existed.",
     "The big biotech meetings to know",
     "DNA \u2192 RNA \u2192 <span class='hl'>Protein</span>.",
     "Learn bioinformatics by solving puzzles",
@@ -119,6 +117,8 @@
     "Asia's CGT: <span class='hl'>Standardization</span> vs. Flexibility",
     "Spatial Multi-Omics Unlocks Tissue Secrets",
     "DAAD: fully-funded study in Germany",
-    "Essential Genes: Not as <span class='hl'>protected</span> as we thought?"
+    "Essential Genes: Not as <span class='hl'>protected</span> as we thought?",
+    "iGEM: the world synthetic biology contest",
+    "An ER doctor became a hospital's first <span class='hl'>AI engineer</span>."
   ]
 }
