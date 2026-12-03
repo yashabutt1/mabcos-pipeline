@@ -1,8 +1,5 @@
 {
   "titles": [
-    "One <span class='hl'>E. coli</span> becomes millions overnight.",
-    "Sanofi Halts Key Immunology Drug",
-    "Your DNA is <span class='hl'>2 metres</span> long.",
     "Your DNA is <span class='hl'>2 metres</span> long.",
     "Interdisciplinary skills now outweigh deep specialization in biotech.",
     "Reading a human genome once cost <span class='hl'>$3 billion</span>.",
@@ -119,6 +116,9 @@
     "An ER doctor became a hospital's first <span class='hl'>AI engineer</span>.",
     "Mesh Woven Into Heart Tissue Harvests Energy From Motion",
     "Erasmus Mundus joint master's",
-    "Hijacking <span class='hl'>viral</span> entry to destroy disease proteins"
+    "Hijacking <span class='hl'>viral</span> entry to destroy disease proteins",
+    "Global Clinical Trial Success Rates by Phase",
+    "iGEM: the world synthetic biology contest",
+    "Triggering <span class='hl'>pyroptosis</span> inside mitochondria to fight tumours"
   ]
 }
