@@ -450,6 +450,21 @@
       "type": "reel",
       "caption": "Most cancer therapies rely on standard apoptosis, but drug-resistant tumours often evade it.\n\nA recent study published in Nature demonstrates a different approach: forcing cancer cells to undergo pyroptosis\u2014an inflammatory form of programmed cell death\u2014from the inside out. Researchers engineered self-assembling nanoparticles that target the mitochondria directly. Once inside, these structures disrupt mitochondrial membranes, releasing damage-associated molecular patterns (DAMPs) that trigger gasdermin-mediated pore formation and cell rupture.\n\nUnlike silent apoptosis, pyroptosis spills pro-inflammatory contents into the tumour microenvironment. This acts as an endogenous adjuvant, recruiting dendritic cells and priming cytotoxic T-lymphocytes for a sustained adaptive immune response against the tumour.\n\nHow might targeting mitochondrial membrane integrity change how we design combination immunotherapies?\n\n\ud83d\udd17 https://www.nature.com/articles/s41565-026-02304-z\n\nTag someone who'd want to see this.\n\n#Biotechnology #CancerResearch #Nanotechnology",
       "file_id": "BAACAgEAAxkDAAIBHWsQwW7ByexO3lyko7lZazJtdEdWAAJjCAACiaKIRISj8Eat01viPQQ"
+    },
+    "2026-12-03-0944/card_1.png": {
+      "type": "card",
+      "caption": "iGEM lets students build real synthetic-biology projects \u2014 and it's a standout on any CV\n\niGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? \ud83d\udc47\n\n\ud83d\udd17 igem.org\n\nFollow @innovationthroughbiotech for more.\n\n#igem #syntheticbiology #competition",
+      "file_id": "AgACAgEAAxkDAAIBDmsPqpxNH-Oyt4ExswAByPqYZe8iTgACTQxrG4migERDzmQCMFfedAEAAwIAA3cAAz0E"
+    },
+    "2026-12-03-0944/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "How do oral bacteria travel to the lower gastrointestinal tract to influence colorectal cancer?\n\nRecent initiatives by dental medicine researchers using statewide biobanks are investigating the mechanistic link between the oral microbiome and colorectal tumorigenesis. Certain periodontal pathogens\u2014most notably *Fusobacterium nucleatum*\u2014are increasingly detected in colorectal carcinoma biopsies, where they actively modulate the tumor microenvironment through virulence factors like the FadA adhesin, which binds to E-cadherin on epithelial cells.\n\nFor researchers and bioinformatics students, this intersection of oral microbiology and oncology underscores the power of large-scale biobanking linked with electronic health records. By analyzing salivary and dental plaque samples alongside longitudinal patient outcomes, scientists can identify microbial biomarkers for early disease risk stratification. This requires proficiency in 16S rRNA gene sequencing, metagenomic assembly, and managing high-dimensional clinical metadata.\n\nWhat computational or lab pipeline do you think is most critical for distinguishing transient oral microbes from permanent gut colonizers in metagenomic data?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/unique-opportunity-in-study-of-colorectal-cancer/\n\nTag someone who'd want to see this.\n\n#Microbiome #ColorectalCancer #Bioinformatics",
+      "file_id": "BAACAgEAAxkDAAIBH2sROjN_BzfE36tNqWn5aJ5dFdCOAALgCAACiaKIRI4QHXgySKqZPQQ"
+    },
+    "2026-12-03-0944/products/B0CX9SQX3X": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda Unisex Lab Coat \u2014 A solid pick for anyone serious about the life sciences \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/B0CX9SQX3X/?tag=ynb0ec-20"
     }
   }
 }

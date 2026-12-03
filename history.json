@@ -1,7 +1,5 @@
 {
   "titles": [
-    "Your DNA is <span class='hl'>2 metres</span> long.",
-    "Interdisciplinary skills now outweigh deep specialization in biotech.",
     "Reading a human genome once cost <span class='hl'>$3 billion</span>.",
     "Smart Lens Measures Stress Via Tears",
     "DNA \u2192 RNA \u2192 <span class='hl'>Protein</span>.",
@@ -119,6 +117,8 @@
     "Hijacking <span class='hl'>viral</span> entry to destroy disease proteins",
     "Global Clinical Trial Success Rates by Phase",
     "iGEM: the world synthetic biology contest",
-    "Triggering <span class='hl'>pyroptosis</span> inside mitochondria to fight tumours"
+    "Triggering <span class='hl'>pyroptosis</span> inside mitochondria to fight tumours",
+    "iGEM: the world synthetic biology contest",
+    "Your <span class='hl'>mouth</span> might hold clues to colorectal cancer"
   ]
 }
