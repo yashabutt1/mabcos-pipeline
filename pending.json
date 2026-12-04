@@ -465,6 +465,21 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Unisex Lab Coat \u2014 A solid pick for anyone serious about the life sciences \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/B0CX9SQX3X/?tag=ynb0ec-20"
+    },
+    "2026-12-04-0338/card_1.png": {
+      "type": "card",
+      "caption": "Cell-free protein synthesis is quietly replacing whole-cell fermentation for high-value biologics.\n\nTraditional recombinant protein expression requires keeping living hosts alive, which introduces variables like metabolic burden, inclusion body formation, and strict containment. CFPS bypasses cellular viability entirely by utilizing lyophilized cell lysates fortified with amino acids, energy substrates, and ATP regeneration systems. This allows researchers to go from a plasmid construct to purified protein in hours rather than weeks.\n\nFrom a technical standpoint, the primary economic bottleneck has historically been the cost of preparing functional S30 extracts and recycling high-energy phosphate bonds like phosphoenolpyruvate. Recent process engineering improvements\u2014such as using maltodextrin and polyphosphate as low-cost energy sources\u2014have reduced reagent costs by over 90% in academic and industrial benchmarks.\n\nFor a practical entry point, look into open-source E. coli extract preparation protocols published in JoVE or peer-reviewed synthetic biology journals to test cell-free transcription-translation (TX-TL) in a standard molecular biology lab without fermentation infrastructure.\n\nSource: Journal of Biological Engineering (Cell-free synthetic biology reviews).\n\nHave you ever run a cell-free transcription reaction in your lab?\n\nTag someone who'd want to see this.\n\n#biotechnology #syntheticbiology #biochem",
+      "file_id": "AgACAgEAAxkDAAIBJWsSNeDpX-dnHD-SZ9ZgdESog-anAAKwDGsbou-QRAai-8H9yd8YAQADAgADdwADPQQ"
+    },
+    "2026-12-04-0338/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAP8aw1-rPL-ltyqTO7RLxiNwQ-7JhQAAvkNaxuElXBE2f9I3nQEJXwBAAMCAAN3AAM9BA"
+    },
+    "2026-12-04-0338/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Maintaining live biotherapeutic products in tropical and resource-limited regions requires solving a fundamental biophysical challenge: dehydration-induced membrane damage.\n\nWhen *Lactobacillus crispatus*\u2014a keystone species for maintaining a healthy vaginal microbiome and low pH\u2014is lyophilized (freeze-dried) for shelf storage, ice crystal formation and water removal disrupt the integrity of the phospholipid bilayer. Researchers have recently engineered inexpensive, heat-resistant formulations using specific lyoprotectants, such as disaccharides like trehalose, which replace water molecules around cellular membranes through hydrogen bonding during the drying process.\n\nThis stabilization prevents protein denaturation and lipid phase transitions at elevated temperatures, removing the strict requirement for cold-chain refrigeration. For translational biologists and formulation scientists, mastering excipient selection in drying protocols is central to improving global access to live biotherapeutic products.\n\nWhat excipients do you typically use in your lab for protecting bacterial viability during lyophilization?\n\n\ud83d\udd17 https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies/\n\nFollow @innovationthroughbiotech for more.\n\n#Biotechnology #Microbiome #Biochemistry",
+      "file_id": "BAACAgEAAxkDAAIBJ2sSNeTKBkn2NeUzeUHDzhX7fBjiAAL1CQACou-QROzGf_QhaI3HPQQ"
     }
   }
 }
