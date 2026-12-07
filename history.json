@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Enzymes make reactions up to a <span class='hl'>billion times</span> faster.",
-    "Your DNA is <span class='hl'>2 metres</span> long.",
-    "Your mitochondria have their <span class='hl'>own DNA</span>.",
     "For rapid pathogen identification in a clinical outbreak, which sequencing method would you prioritize?",
     "Your mitochondria have their <span class='hl'>own DNA</span>.",
     "One <span class='hl'>E. coli</span> becomes millions overnight.",
@@ -119,6 +116,9 @@
     "EMBO fellowships & practical courses",
     "Dual molecular weight <span class='hl'>hyaluronic acid</span> heals periodontium",
     "iGEM: the world synthetic biology contest",
-    "<span class='hl'>CAR-T</span> reprograms your own cells to hunt cancer."
+    "<span class='hl'>CAR-T</span> reprograms your own cells to hunt cancer.",
+    "The scissors that rewrote biology",
+    "iGEM: the world synthetic biology contest",
+    "Portable <span class='hl'>3D imaging</span> is democratizing structural biology."
   ]
 }
