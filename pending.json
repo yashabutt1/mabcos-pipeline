@@ -615,6 +615,21 @@
       "type": "reel",
       "caption": "Access to high-end confocal and light-sheet microscopes has historically been bottlenecked by core facility budgets and specialized maintenance.\n\nEnter Flamingo: a newly engineered, portable, and modular 3D microscope designed to bypass the physical and financial constraints of traditional benchtop systems. By lowering the barrier to volumetric live-cell imaging, portable open-architecture systems allow researchers in resource-limited settings to capture sub-cellular dynamics without relying on million-dollar centralized hardware.\n\nFrom a biochemical standpoint, capturing true 3D spatial data in real-time is vital for tracking protein localization, organelle interactions, and microbial biofilms in native environments rather than distorted fixations. When hardware moves from a static core facility directly to the field or a collaborating lab, the reproducibility and scope of global biological data collection fundamentally shift.\n\nHow would portable high-resolution imaging change the specific questions you are asking in your lab or field research today?\n\n\ud83d\udd17 https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/\n\nTag someone who'd want to see this.\n\n#Biotechnology #Microscopy #Bioinformatics",
       "file_id": "BAACAgEAAxkDAAIBUGsXIwEaKKCOWnGbAmDNie1LViz0AAJSCQACg7e5RMc3auQRTy9hPQQ"
+    },
+    "2026-12-08-0357/card_1.png": {
+      "type": "card",
+      "caption": "Most farms still can't test their own soil \u2014 and the labs barely exist\n\nSoil & water testing is a recurring, real need with few local labs. Low-ish startup cost, steady customers. Would you run one?\n\nTag someone who'd want to see this.\n\n#biotechnology #agritech #startup",
+      "file_id": "AgACAgEAAxkDAAIBUWsXgGMgsXyqIJIx6h2gc9Q2qWBkAAKNDWsbg7e5RJw4QEi3Ul-0AQADAgADdwADPQQ"
+    },
+    "2026-12-08-0357/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAIBUmsXgGSBWaO0qPsP4Wk_Zv2DDcJnAAKODWsbg7e5RLQPDW0VNkJNAQADAgADdwADPQQ"
+    },
+    "2026-12-08-0357/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Hair has always been the enemy of high-density scalp electroencephalography.\n\nStandard EEG requires abrasive preparation, conductive gels, and careful placement to bypass individual strands and achieve low skin-electrode contact impedance. When hair interferes with the Ag/AgCl surface, signal-to-noise ratios drop significantly. To solve this without shaving, researchers are turning to PEDOT:PSS and other novel conductive polymer formulations that can be applied directly as dyes, turning hair fibers themselves into active signal pathways.\n\nChemically, these conjugated polymers coat the keratin structure, creating a continuous conductive path from the scalp surface up through the hair shaft. This drastically reduces contact resistance and allows conventional recording pins or flexible arrays to interface with the scalp without mechanical interference. For neuroengineers, this bridges a major gap between dry electrode limitations and gel-based laboratory setups, opening doors for continuous, long-term ambulatory brain-computer interfaces.\n\nWhat other biological surfaces could be chemically modified for bioelectronic integration?\n\n\ud83d\udd17 https://spectrum.ieee.org/hair-dye-eeg-electroencephalography\n\nShare it with someone who'd find it useful.\n\n#Neuroengineering #Biomaterials #EEG",
+      "file_id": "BAACAgEAAxkDAAIBU2sXgGcz2-BICy9HVxSFUfOJHtfXAAKcCQACg7e5RLGqM1b4JAbnPQQ"
     }
   }
 }
