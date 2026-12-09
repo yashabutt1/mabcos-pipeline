@@ -25,6 +25,7 @@ HERE = Path(__file__).resolve().parent
 PENDING = HERE / "pending.json"
 PUBLISHED = HERE / "published.json"
 COMMENTS = HERE / "comments.json"
+HEALTH = HERE / "app_health.json"
 
 
 def _load_json(path, default):
@@ -378,6 +379,48 @@ def _scan_comments() -> None:
         print(f"  comment scan error (continuing): {exc}", flush=True)
 
 
+def _app_access_ok() -> bool:
+    """One cheap Graph read to tell whether the Meta app can still use the API.
+    Returns False while the app is restricted (token calls fail, code 190)."""
+    try:
+        token = post_fb.resolve_token()  # cached after the first success this run
+        r = requests.get(f"https://graph.facebook.com/v21.0/{post_fb.page_id()}",
+                         params={"fields": "id", "access_token": token}, timeout=20)
+        return bool(r.ok and r.json().get("id"))
+    except Exception:
+        return False
+
+
+def _health_check() -> None:
+    """Track the Meta app restriction (see Platform Term 7.e.i.2 appeal): push a
+    Telegram alert the moment API access is RESTORED — or if it gets restricted
+    again — so the appeal outcome reaches your phone without watching the dashboard.
+    Costs one tiny API read; the restricted/ok state persists in app_health.json so
+    the alert fires once per transition, not every run."""
+    import time
+    st = _load_json(HEALTH, {"restricted": True})
+    prev_restricted = bool(st.get("restricted", True))
+    ok = _app_access_ok()
+    try:
+        import notify
+        if prev_restricted and ok:
+            notify.send_notice(
+                "✅ MABCOS Meta app access RESTORED — the Facebook/Instagram posting "
+                "restriction looks lifted. Approve your queued items and they'll publish.")
+        elif (not prev_restricted) and (not ok):
+            notify.send_notice(
+                "⚠️ MABCOS Meta app access looks RESTRICTED again — posts will fail "
+                "until it's resolved in the App Dashboard.")
+    except Exception as exc:
+        print(f"  health alert failed: {exc}", flush=True)
+    st["restricted"] = (not ok)
+    st["checked_at"] = int(time.time())
+    try:
+        _save_json(HEALTH, st)
+    except Exception:
+        pass
+
+
 def main():
     import time
     budget = int(os.getenv("MABCOS_POLL_SECONDS", "0") or 0)
@@ -386,6 +429,9 @@ def main():
     # drove the Graph API volume that got the app restricted; a reply arriving within a
     # couple of hours is plenty for engagement.
     scan_every = int(os.getenv("MABCOS_SCAN_SECONDS", "7200") or 7200)
+    # Check whether the Meta app restriction has been lifted (default every 6h). Each
+    # run also checks once at start, so recovery is caught within a run cycle (~5.5h).
+    health_every = int(os.getenv("MABCOS_HEALTH_SECONDS", "21600") or 21600)
     # One in-memory state for the whole run. Start the offset at 0: Telegram only
     # returns updates it hasn't confirmed yet, and each long-poll iteration confirms
     # the previous batch, so handled taps never come back even though the poll never
@@ -397,8 +443,15 @@ def main():
     total = 0
     loops = 0
     last_scan = 0.0
+    last_health = 0.0
     while True:
         loops += 1
+        if time.time() - last_health >= health_every:
+            try:
+                _health_check()
+            except Exception as exc:
+                print(f"  health check error (continuing): {exc}", flush=True)
+            last_health = time.time()
         if time.time() - last_scan >= scan_every:
             _scan_comments()
             last_scan = time.time()
