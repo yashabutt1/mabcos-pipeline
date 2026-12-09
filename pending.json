@@ -645,6 +645,21 @@
       "type": "reel",
       "caption": "Deep-sea symbioses are rewriting how we understand the limits of cellular respiration.\n\nRecent research highlights a remarkable deep-sea marine organism that houses sulfur-oxidizing chemosynthetic bacteria within a specialized, membrane-bound cellular structure. Unlike typical endosymbiosis where bacteria reside freely in the host cytoplasm or specialized cells called bacteriocytes, this distinct intracellular compartment functions almost like an integrated organelle, coordinating nutrient exchange in anoxic environments.\n\nFrom a biochemical standpoint, this requires complex metabolic cross-talk. The host must regulate transport mechanisms for inorganic electron donors and carbon metabolites while preventing immune clearance of the intracellular bacteria. Understanding how these metabolic pathways interface offers a compelling parallel to primary endosymbiotic events, such as the evolutionary origin of mitochondria and plastids.\n\nFor researchers studying metabolic engineering and synthetic biology, analyzing these natural transport proteins could inform the design of artificial organelles for targeted metabolite production. What specific transport mechanisms do you think are most critical for maintaining stability in obligate intracellular symbioses?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/11/261128014301.htm\n\nFollow @innovationthroughbiotech for more.\n\n#Biochemistry #CellBiology #Symbiosis",
       "file_id": "BAACAgEAAxkDAAIBVmsYYae10-uz3g-ZGkfpblhT9wolAAJOCQAC2DzBROuTmaBfy1i9PQQ"
+    },
+    "2026-12-09-0107/card_1.png": {
+      "type": "card",
+      "caption": "Sequencing a genome is now cheap \u2014 reading the data is the real bottleneck\n\nSequencing is cheap \u2014 analysis is the bottleneck. A small team can offer bioinformatics as a service, remotely, worldwide. Who'd you hire first?\n\nTag someone who'd want to see this.\n\n#bioinformatics #datascience #startup",
+      "file_id": "AgACAgEAAxkDAAIBV2sYqgAB8LOLMNdJiIJbn_NVu6dp2wACeAxrG9g8yUSiM6QFbeB3rgEAAwIAA3cAAz0E"
+    },
+    "2026-12-09-0107/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAIBUmsXgGSBWaO0qPsP4Wk_Zv2DDcJnAAKODWsbg7e5RLQPDW0VNkJNAQADAgADdwADPQQ"
+    },
+    "2026-12-09-0107/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "A newly classified bacterial species, Pseudomonas panaciradicis, has been isolated from the medicinal plant Panax vietnamensis.\n\nEndophytes reside within plant tissues without causing disease, often forming mutualistic relationships by synthesizing secondary metabolites or enhancing nutrient acquisition. When researchers perform descriptive metagenomics alongside whole-genome sequencing on such isolates, they are not just cataloging biodiversity\u2014they are hunting for biosynthetic gene clusters (BGCs) responsible for stress tolerance and antimicrobial production. By analyzing the draft genome of Pseudomonas panaciradicis, bioinformaticians can map pathways involved in phosphorus solubilization and siderophore synthesis, shedding light on the molecular dialogue between host and microbiome.\n\nFor early-career researchers, this workflow highlights the power of combining traditional microbiology with high-throughput sequencing. Assembling genomes from root isolates allows us to mine for novel enzymes and understand how specific bacterial taxa contribute to the resilience of high-value medicinal crops.\n\nWhat computational tool do you routinely use for bacterial whole-genome assembly and annotation?\n\n\ud83d\udd17 https://www.nature.com/articles/s41598-026-77534-1\n\nTag someone who'd want to see this.\n\n#Biotechnology #MicrobialGenomics #Bioinformatics",
+      "file_id": "BAACAgEAAxkDAAIBWWsYqgOK6H65KPaKnbtMcT4OG4rLAAJBBwAC2DzJRA3oryqhbL5DPQQ"
     }
   }
 }
