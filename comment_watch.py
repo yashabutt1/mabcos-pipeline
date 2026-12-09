@@ -29,8 +29,12 @@ HERE = Path(__file__).resolve().parent
 PUBLISHED = HERE / "published.json"
 COMMENTS = HERE / "comments.json"
 
-LOOKBACK_SECONDS = 3 * 24 * 3600   # only watch posts from the last 3 days
+LOOKBACK_SECONDS = 36 * 3600       # only watch posts from the last ~1.5 days
 MAX_SEEN = 500                      # cap the dedup list
+# Only ever scan the most recent few posts per pass. Each post costs one Graph API
+# call; combined with an infrequent scan interval this keeps total API volume minimal
+# (the earlier "scan up to 60 posts every 10 min, 24/7" is what tripped Meta's limits).
+MAX_WATCH = 8
 
 
 def _load(path: Path, default: dict) -> dict:
@@ -76,6 +80,7 @@ def _post_url(target_id: str) -> str:
 
 def scan() -> int:
     targets = _load(PUBLISHED, {"targets": []}).get("targets", [])
+    targets = targets[-MAX_WATCH:]   # most recent posts only — caps Graph API calls per scan
     state = _load(COMMENTS, {"seen": [], "pending": {}})
     seen = set(state.get("seen", []))
     pending = state.get("pending", {})
@@ -96,7 +101,7 @@ def scan() -> int:
         if not oid:
             continue
         try:
-            comments = post_fb.list_comments(oid, token=token)
+            comments = post_fb.list_comments(oid, token=token, limit=15)
         except Exception as exc:
             print(f"  comments fetch failed for {oid} ({exc})")
             continue

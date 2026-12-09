@@ -19,7 +19,18 @@ def _env(name: str) -> str:
     return value
 
 
+# Resolve the Page token ONCE per process and reuse it. Previously every post and
+# every comment/IG call re-ran debug_token + /me/accounts (2 Graph calls each time),
+# which — under the 24/7 poller — produced a large, unnecessary API-call volume. The
+# poll runs one long process, so a per-process cache cuts those calls to a single pair.
+_PAGE_TOKEN_CACHE: dict = {}
+
+
 def _resolve_page_access_token(page_id: str) -> str:
+    cached = _PAGE_TOKEN_CACHE.get(page_id)
+    if cached:
+        return cached
+
     configured_token = os.getenv("FB_PAGE_TOKEN", "").strip()
     if not configured_token:
         raise RuntimeError("Set FB_PAGE_TOKEN to either a Page access token or a user token that can access /me/accounts")
@@ -34,6 +45,7 @@ def _resolve_page_access_token(page_id: str) -> str:
     token_type = debug_payload.get("data", {}).get("type", "").upper()
     if token_type == "PAGE":
         print(f"Using configured Page access token for page {page_id}")
+        _PAGE_TOKEN_CACHE[page_id] = configured_token
         return configured_token
 
     if token_type not in ("USER", "SYSTEM_USER"):
@@ -52,6 +64,7 @@ def _resolve_page_access_token(page_id: str) -> str:
             page_token = page.get("access_token", "").strip()
             if page_token:
                 print(f"Resolved Page access token from /me/accounts for page {page_id}")
+                _PAGE_TOKEN_CACHE[page_id] = page_token
                 return page_token
 
     raise RuntimeError("Could not resolve a Page access token from /me/accounts. Grant the app the required Page permissions and use a Page access token in FB_PAGE_TOKEN.")

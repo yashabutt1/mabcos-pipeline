@@ -64,9 +64,10 @@ jobs:
           # A manual run may pass a shorter 'seconds' to test the self-chain; schedule/self-dispatch
           # runs pass nothing and get the full window.
           MABCOS_POLL_SECONDS: ${{ github.event.inputs.seconds || '19800' }}
-          # Rescan published posts for new comments every 10 min during the long run, so
-          # reply alerts stay responsive.
-          MABCOS_SCAN_SECONDS: "600"
+          # Rescan published posts for new comments every 2h (was 10 min). Frequent 24/7
+          # comment scanning drove the Graph API volume that got the app restricted under
+          # Platform Term 7.e.i.2; 2h is ample for timely replies.
+          MABCOS_SCAN_SECONDS: "7200"
           # Refresh the queued items from the live repo each loop, so cards queued AFTER
           # this job started are still approvable.
           PENDING_URL: "https://raw.githubusercontent.com/yashabutt1/mabcos-pipeline/master/pending.json"

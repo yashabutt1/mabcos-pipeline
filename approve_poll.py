@@ -161,7 +161,7 @@ def _cross_post_instagram(res, it):
             # public source URL — poll until it's ready, then hand it to Instagram.
             import time
             url = None
-            for _ in range(15):
+            for _ in range(6):
                 url = post_fb.video_source_url(media_id)
                 if url:
                     break
@@ -382,7 +382,10 @@ def main():
     import time
     budget = int(os.getenv("MABCOS_POLL_SECONDS", "0") or 0)
     deadline = time.time() + budget
-    scan_every = int(os.getenv("MABCOS_SCAN_SECONDS", "600") or 600)
+    # Scan comments infrequently (default 2h). Frequent 24/7 comment scanning is what
+    # drove the Graph API volume that got the app restricted; a reply arriving within a
+    # couple of hours is plenty for engagement.
+    scan_every = int(os.getenv("MABCOS_SCAN_SECONDS", "7200") or 7200)
     # One in-memory state for the whole run. Start the offset at 0: Telegram only
     # returns updates it hasn't confirmed yet, and each long-poll iteration confirms
     # the previous batch, so handled taps never come back even though the poll never
