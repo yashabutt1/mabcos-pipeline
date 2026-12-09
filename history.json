@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Bioinformatics should be mandatory in every biology degree",
-    "mRNA doesn't change your DNA.",
-    "For preclinical drug testing, which model offers more physiological relevance?",
     "<span class='hl'>CRISPR</span> = molecular scissors you can program.",
     "Wet lab skills are increasingly undervalued.",
     "Your mitochondria have their <span class='hl'>own DNA</span>.",
@@ -119,6 +116,9 @@
     "DAAD: fully-funded study in Germany",
     "Discovering a novel root endophyte in <span class='hl'>Panax vietnamensis</span>",
     "Erasmus Mundus joint master's",
-    "Testing non-hormonal contraception on a <span class='hl'>fallopian tube</span> chip"
+    "Testing non-hormonal contraception on a <span class='hl'>fallopian tube</span> chip",
+    "Which bioinformatics file format stores quality scores as ASCII characters shifted by +33?",
+    "Erasmus Mundus joint master's",
+    "Finding hidden genes with <span class='hl'>k-mer</span> counting"
   ]
 }
