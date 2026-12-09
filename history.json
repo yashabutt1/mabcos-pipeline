@@ -1,7 +1,5 @@
 {
   "titles": [
-    "One <span class='hl'>E. coli</span> becomes millions overnight.",
-    "Much of modern medicine is <span class='hl'>brewed</span>, not synthesized.",
     "Bioinformatics should be mandatory in every biology degree",
     "mRNA doesn't change your DNA.",
     "For preclinical drug testing, which model offers more physiological relevance?",
@@ -119,6 +117,8 @@
     "Deep-sea creatures evolved a radical <span class='hl'>symbiotic organelle</span>.",
     "Bioinformatics-as-a-service",
     "DAAD: fully-funded study in Germany",
-    "Discovering a novel root endophyte in <span class='hl'>Panax vietnamensis</span>"
+    "Discovering a novel root endophyte in <span class='hl'>Panax vietnamensis</span>",
+    "Erasmus Mundus joint master's",
+    "Testing non-hormonal contraception on a <span class='hl'>fallopian tube</span> chip"
   ]
 }
