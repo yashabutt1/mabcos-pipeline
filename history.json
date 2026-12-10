@@ -1,8 +1,5 @@
 {
   "titles": [
-    "<span class='hl'>CRISPR</span> = molecular scissors you can program.",
-    "Wet lab skills are increasingly undervalued.",
-    "Your mitochondria have their <span class='hl'>own DNA</span>.",
     "AI predicted <span class='hl'>200 million</span> protein structures.",
     "Scaling biomanufacturing is biotech's biggest bottleneck.",
     "AI can now <span class='hl'>design proteins</span> that never existed.",
@@ -119,6 +116,9 @@
     "Testing non-hormonal contraception on a <span class='hl'>fallopian tube</span> chip",
     "Which bioinformatics file format stores quality scores as ASCII characters shifted by +33?",
     "Erasmus Mundus joint master's",
-    "Finding hidden genes with <span class='hl'>k-mer</span> counting"
+    "Finding hidden genes with <span class='hl'>k-mer</span> counting",
+    "Bioinformatics should be mandatory in every biology degree",
+    "EMBO fellowships & practical courses",
+    "Does <span class='hl'>cryostorage</span> quietly rewrite your cell lines?"
   ]
 }

@@ -685,6 +685,21 @@
       "type": "reel",
       "caption": "How do bioinformaticians find candidate genes for agronomic traits when a reference genome is incomplete?\n\nIn a recent Nature study, researchers applied k-mer-based association mapping to identify candidate genes controlling key agronomic traits in spinach. Instead of relying solely on costly, time-consuming reference genome assemblies, this approach breaks sequencing reads into overlapping substrings of length *k* (k-mers).\n\nBy directly associating these k-mer frequency variations with phenotypic traits across diverse populations, scientists can bypass assembly bottlenecks and pinpoint causative genetic variants\u2014even in repetitive or highly heterozygous plant genomes. This computational shortcut accelerates marker-assisted selection for breeders working on crop resilience.\n\nHave you ever used k-mer counting tools like Jellyfish or FSRef in your own genomic pipelines?\n\n\ud83d\udd17 https://www.nature.com/articles/s41598-026-82432-7\n\nTag someone who'd want to see this.\n\n#Bioinformatics #Genomics #PlantBiotech",
       "file_id": "BAACAgEAAxkDAAIBXmsZ3bvElEzG37WwdisaVqwOOw5uAAIhDAACsKLQRFE-xI_hI_EvPQQ"
+    },
+    "2026-12-10-0527/card_1.png": {
+      "type": "card",
+      "caption": "Every biology student should have to write at least one line of code before they graduate\n\nThe modern lab runs on sequencing data, not just pipettes \u2014 yet most degrees still treat coding as optional. Students who can't analyze their own data end up dependent on whoever can.\n\nWhere do you stand?\n\nFollow @innovationthroughbiotech for more.\n\n#bioinformatics #stem #biotechnology",
+      "file_id": "AgACAgEAAxkDAAIBX2saOFa25ArBcYcJjl2ZVmV6ATRMAAKGDWsbsKLQRLSo3AeLar5-AQADAgADdwADPQQ"
+    },
+    "2026-12-10-0527/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBYGsaOFhR9X5rvU_mix6IsEJUrZnMAAKHDWsbsKLQRNNMbSP_FnbLAQADAgADdwADPQQ"
+    },
+    "2026-12-10-0527/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "We treat liquid nitrogen storage as a biological pause button, but recent transcriptomic data shows the thaw tells a different story.\n\nA recent study in Nature evaluated fibroblasts after long-term cryostorage and found significant transcriptomic remodelling, extracellular matrix (ECM) alterations, and elevated oxidative stress markers. When researchers use these compromised donor cells for somatic cell nuclear transfer (SCNT), these underlying stress signatures and matrix changes directly impair developmental competence in the resulting embryos.\n\nIn practical terms, this means standard slow-freezing or vitrification protocols aren't truly inert. The freeze-thaw cycle triggers stress pathways that persist past the initial recovery phase, altering gene expression profiles before you even run your assay or use the cells for downstream applications.\n\nHow does your lab currently monitor cell line integrity and passage stress after long-term thaw?\n\n\ud83d\udd17 https://www.nature.com/articles/s41598-026-83216-9\n\nShare it with someone who'd find it useful.\n\n#Biotechnology #CellBiology #Transcriptomics",
+      "file_id": "BAACAgEAAxkDAAIBYWsaOFo_XSZ6TJrrcB_Fr-0AAezhCAACXQwAArCi0ESkRlzXxbIT8T0E"
     }
   }
 }
