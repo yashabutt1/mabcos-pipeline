@@ -700,6 +700,21 @@
       "type": "reel",
       "caption": "We treat liquid nitrogen storage as a biological pause button, but recent transcriptomic data shows the thaw tells a different story.\n\nA recent study in Nature evaluated fibroblasts after long-term cryostorage and found significant transcriptomic remodelling, extracellular matrix (ECM) alterations, and elevated oxidative stress markers. When researchers use these compromised donor cells for somatic cell nuclear transfer (SCNT), these underlying stress signatures and matrix changes directly impair developmental competence in the resulting embryos.\n\nIn practical terms, this means standard slow-freezing or vitrification protocols aren't truly inert. The freeze-thaw cycle triggers stress pathways that persist past the initial recovery phase, altering gene expression profiles before you even run your assay or use the cells for downstream applications.\n\nHow does your lab currently monitor cell line integrity and passage stress after long-term thaw?\n\n\ud83d\udd17 https://www.nature.com/articles/s41598-026-83216-9\n\nShare it with someone who'd find it useful.\n\n#Biotechnology #CellBiology #Transcriptomics",
       "file_id": "BAACAgEAAxkDAAIBYWsaOFo_XSZ6TJrrcB_Fr-0AAezhCAACXQwAArCi0ESkRlzXxbIT8T0E"
+    },
+    "2026-12-10-1722/card_1.png": {
+      "type": "card",
+      "caption": "The DNA in one of your cells would stretch two metres if you uncoiled it\n\nEvery cell packs ~2m of DNA into a nucleus millionths of a metre across. The packing problem alone is a marvel. What fact still amazes you?\n\nFollow @innovationthroughbiotech for more.\n\n#dna #cellbiology #biology",
+      "file_id": "AgACAgEAAxkDAAIBYmsa3-HPaqWYmRuYA-sTKBbc_ZgxAAIFDWsbsKLYRLxfk0A1Eg8pAQADAgADdwADPQQ"
+    },
+    "2026-12-10-1722/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAIBUmsXgGSBWaO0qPsP4Wk_Zv2DDcJnAAKODWsbg7e5RLQPDW0VNkJNAQADAgADdwADPQQ"
+    },
+    "2026-12-10-1722/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "When engineering cellular pathways, a persistent challenge is pleiotropy: mutating an enzyme to alter its interaction network usually destroys its catalytic function.\n\nRecent structural biology findings demonstrate that specific point mutations outside the active site can alter allosteric conformations enough to selectively disrupt downstream protein-protein interactions while leaving core catalytic turnover intact. This discovery highlights the modularity of protein surfaces, proving that binding interfaces and active sites can be independently evolved for synthetic biology applications.\n\nFor researchers designing targeted interventions in dysregulated pathways, this means we can theoretically silence pathological signaling cascades without halting the essential housekeeping reactions catalyzed by the same enzyme. How might this allosteric uncoupling change your approach to directed evolution experiments?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/12/261207182451.htm\n\nTag someone who'd want to see this.\n\n#Biochemistry #ProteinEngineering #SyntheticBiology",
+      "file_id": "BAACAgEAAxkDAAIBZGsa3-TPJwyjf7LCmAAB3vTJHEnujgACpQgAArCi2ERobJ7fiqkrjD0E"
     }
   }
 }
