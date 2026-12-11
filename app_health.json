@@ -1,5 +1,5 @@
 {
   "restricted": true,
   "note": "Meta app 4507712589472058 restricted under Platform Term 7.e.i.2 as of 2026-12-09; appeal submitted. The poller flips this to false and sends a Telegram alert when API access is restored.",
-  "checked_at": 1796926121
+  "checked_at": 1796945946
 }
