@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Your body makes <span class='hl'>billions</span> of unique antibodies.",
-    "A single genome is <span class='hl'>3 billion</span> letters of code.",
-    "5 places to find biotech scholarships",
     "Antibiotic resistance kills over a <span class='hl'>million</span> people a year.",
     "Acorns Predict Lyme Risk",
     "You carry more <span class='hl'>microbial cells</span> than human ones.",
@@ -119,6 +116,9 @@
     "Engineering <span class='hl'>Spirulina</span> to produce active Vitamin B12",
     "AlphaFold2 solved structure prediction, but it created a validation crisis",
     "Erasmus Mundus joint master's",
-    "AI redesigns enzymes to fight <span class='hl'>osteoarthritis</span>"
+    "AI redesigns enzymes to fight <span class='hl'>osteoarthritis</span>",
+    "AlphaFold solved protein structure, not protein function.",
+    "Erasmus Mundus joint master's",
+    "Degrading extracellular proteins <span class='hl'>inside</span> the lysosome"
   ]
 }
