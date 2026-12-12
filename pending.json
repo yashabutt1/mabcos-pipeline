@@ -760,6 +760,21 @@
       "type": "reel",
       "caption": "Targeted protein degradation has largely been restricted to the intracellular space using PROTACs\u2014until now.\n\nTraditional Proteolysis Targeting Chimeras (PROTACs) rely on the ubiquitin-proteasome system to clear intracellular proteins. But extracellular proteins, which make up a massive portion of the secretome and membrane-bound proteome, are largely inaccessible to this machinery. Recent research published in Nature demonstrates a fluoropeptide nanoparticle strategy that bypasses this limitation, enabling the targeted degradation of extracellular proteins.\n\nThe mechanism hinges on vimentin-mediated lysosomal trafficking. The fluoropeptide nanoparticle binds the extracellular target protein, recruits it to the cell surface, and leverages intermediate filament vimentin to direct the complex toward internalization and subsequent lysosomal degradation. By co-opting this endogenous structural protein for vesicular transport, the system achieves targeted clearance without relying on traditional receptor-mediated endocytosis pathways.\n\nFor researchers working in targeted therapeutics, this study expands the scope of degrader design beyond the cytosol. What extracellular pathway could you target next using non-canonical trafficking routes?\n\n\ud83d\udd17 https://www.nature.com/articles/s41565-026-02355-2\n\nShare it with someone who'd find it useful.\n\n#Biotechnology #Biochemistry #Nanotechnology",
       "file_id": "BAACAgEAAxkDAAIBbWscRLLZKu4sD_C92vPrS0etIaWPAALCBwACKGrpRBEKBqYTB7_HPQQ"
+    },
+    "2026-12-12-0104/card_1.png": {
+      "type": "card",
+      "caption": "You can learn real bioinformatics for free \u2014 by solving puzzles, not reading textbooks\n\nRosalind teaches coding + biology through puzzles \u2014 perfect for beginners. Start \ud83d\udc49 rosalind.info. Tried it yet? \ud83d\udc47\n\n#bioinformatics #learntocode #python",
+      "file_id": "AgACAgEAAxkDAAIBbmscnb5DJI6aYmoPn6EAAf4WWZE2FAAC0A1rGyhq6UQgIF__fWjOfAEAAwIAA3cAAz0E"
+    },
+    "2026-12-12-0104/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAIBUmsXgGSBWaO0qPsP4Wk_Zv2DDcJnAAKODWsbg7e5RLQPDW0VNkJNAQADAgADdwADPQQ"
+    },
+    "2026-12-12-0104/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Biologists often focus on biochemical signaling, but mechanical forces dictate tissue pathology just as powerfully.\n\nIn hepatic fibrosis, chronic injury triggers the trans-differentiation of quiescent hepatic stellate cells (HSCs) into contractile, proliferative myofibroblasts. Recent work in Nature demonstrates that mechanical tension is not merely a byproduct of this extracellular matrix stiffening\u2014it actively guides directional cell migration. As tissue stiffness increases, HSCs sense these biophysical cues through mechanotransduction pathways, polarizing their cytoskeleton to migrate toward regions of higher mechanical stress.\n\nThis tension-induced migration creates a positive feedback loop, concentrating fibrogenic cells at sites of injury and accelerating scar formation before biochemical signals alone can account for the damage. Understanding mechanotaxis in fibrosis opens new therapeutic avenues beyond traditional kinase inhibitors, pointing toward strategies that target cellular mechanosensors like focal adhesion kinase or Piezo channels.\n\nHow does your current research integrate biophysical cues with traditional biochemical assays?\n\n\ud83d\udd17 https://www.nature.com/articles/s41551-026-01883-5\n\nTag someone who'd want to see this.\n\n#Biophysics #CellBiology #LiverFibrosis #Mechanotransduction #NatureResearch",
+      "file_id": "BAACAgEAAxkDAAIBcGscncG6JhtKGH_ADeKHjbDQiUmqAAIGCAACKGrpRO-eBC6Wj24-PQQ"
     }
   }
 }

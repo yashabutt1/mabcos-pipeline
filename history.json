@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Antibiotic resistance kills over a <span class='hl'>million</span> people a year.",
-    "Acorns Predict Lyme Risk",
-    "You carry more <span class='hl'>microbial cells</span> than human ones.",
     "Scientists can now <span class='hl'>program cells</span> like computers.",
     "Wet lab scientists *must* code.",
     "Every thought you have runs on <span class='hl'>molecular signals</span>.",
@@ -119,6 +116,9 @@
     "AI redesigns enzymes to fight <span class='hl'>osteoarthritis</span>",
     "AlphaFold solved protein structure, not protein function.",
     "Erasmus Mundus joint master's",
-    "Degrading extracellular proteins <span class='hl'>inside</span> the lysosome"
+    "Degrading extracellular proteins <span class='hl'>inside</span> the lysosome",
+    "Learn bioinformatics by solving puzzles",
+    "DAAD: fully-funded study in Germany",
+    "Mechanical <span class='hl'>tension</span> drives liver fibrosis progression"
   ]
 }
