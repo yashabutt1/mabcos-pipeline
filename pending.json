@@ -775,6 +775,21 @@
       "type": "reel",
       "caption": "Biologists often focus on biochemical signaling, but mechanical forces dictate tissue pathology just as powerfully.\n\nIn hepatic fibrosis, chronic injury triggers the trans-differentiation of quiescent hepatic stellate cells (HSCs) into contractile, proliferative myofibroblasts. Recent work in Nature demonstrates that mechanical tension is not merely a byproduct of this extracellular matrix stiffening\u2014it actively guides directional cell migration. As tissue stiffness increases, HSCs sense these biophysical cues through mechanotransduction pathways, polarizing their cytoskeleton to migrate toward regions of higher mechanical stress.\n\nThis tension-induced migration creates a positive feedback loop, concentrating fibrogenic cells at sites of injury and accelerating scar formation before biochemical signals alone can account for the damage. Understanding mechanotaxis in fibrosis opens new therapeutic avenues beyond traditional kinase inhibitors, pointing toward strategies that target cellular mechanosensors like focal adhesion kinase or Piezo channels.\n\nHow does your current research integrate biophysical cues with traditional biochemical assays?\n\n\ud83d\udd17 https://www.nature.com/articles/s41551-026-01883-5\n\nTag someone who'd want to see this.\n\n#Biophysics #CellBiology #LiverFibrosis #Mechanotransduction #NatureResearch",
       "file_id": "BAACAgEAAxkDAAIBcGscncG6JhtKGH_ADeKHjbDQiUmqAAIGCAACKGrpRO-eBC6Wj24-PQQ"
+    },
+    "2026-12-12-0722/card_1.png": {
+      "type": "card",
+      "caption": "mRNA was built to make almost any protein \u2014 the vaccines were only the beginning\n\nmRNA is a programmable platform \u2014 instruct cells to make almost any protein. Cancer and rare-disease trials are next. Where do you think it goes?\n\nFollow @innovationthroughbiotech for more.\n\n#mrna #biotechnology #vaccines",
+      "file_id": "AgACAgEAAxkDAAIBcWsc9m_6_YH80KPrFVil2aiDTU5cAALzDWsbKGrpRDuCIvnwOz_2AQADAgADdwADPQQ"
+    },
+    "2026-12-12-0722/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBYGsaOFhR9X5rvU_mix6IsEJUrZnMAAKHDWsbsKLQRNNMbSP_FnbLAQADAgADdwADPQQ"
+    },
+    "2026-12-12-0722/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Most non-African human genomes are about 1 to 2 percent Neanderthal, but you didn't inherit it in even chunks.\n\nWhen *Homo sapiens* expanded out of Africa around 60,000 to 70,000 years ago, they interbred with Neanderthals. Because these archaic introgression events happened relatively few generations ago, the introgressed segments inherited by modern humans initially arrived as large, unbroken chromosomal blocks. \n\nOver millennia, meiotic recombination breaks these blocks down into progressively smaller fragments. Population geneticists like David Reich at Harvard track these segment lengths and linkage disequilibrium patterns to date admixture events and measure negative selection. Many Neanderthal alleles were deleterious to modern humans\u2014affecting fertility or immune regulation\u2014and were purged by purifying selection, while others conferred adaptive immunity against novel pathogens in Eurasia.\n\nWhich statistical method do you prefer for detecting archaic introgression in modern genomes: $f_4$-statistics or ancestral recombination graphs?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/why-do-so-many-people-have-neanderthal-dna/\n\n#Genomics #Bioinformatics #PopulationGenetics",
+      "file_id": "BAACAgEAAxkDAAIBc2sc9nNMkBbB1G1LNra5ZSkOUfR-AAIyCAACKGrpRDuyyNSkZkEEPQQ"
     }
   }
 }

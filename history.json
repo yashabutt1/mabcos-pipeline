@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Scientists can now <span class='hl'>program cells</span> like computers.",
-    "Wet lab scientists *must* code.",
-    "Every thought you have runs on <span class='hl'>molecular signals</span>.",
     "A virus is just <span class='hl'>genes in a shell</span>.",
     "<span class='hl'>PCR</span> copies one DNA strand into billions.",
     "How much DNA do you share?",
@@ -119,6 +116,9 @@
     "Degrading extracellular proteins <span class='hl'>inside</span> the lysosome",
     "Learn bioinformatics by solving puzzles",
     "DAAD: fully-funded study in Germany",
-    "Mechanical <span class='hl'>tension</span> drives liver fibrosis progression"
+    "Mechanical <span class='hl'>tension</span> drives liver fibrosis progression",
+    "mRNA is a platform, not one vaccine",
+    "EMBO fellowships & practical courses",
+    "Why do you carry <span class='hl'>Neanderthal</span> DNA?"
   ]
 }
