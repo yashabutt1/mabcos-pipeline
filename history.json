@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Your grades matter less than your lab skills",
-    "AI can now <span class='hl'>design proteins</span> that never existed.",
-    "Your DNA is <span class='hl'>2 metres</span> long.",
     "Delivering CRISPR: The Real Challenge",
     "AI predicted <span class='hl'>200 million</span> protein structures.",
     "Every thought you have runs on <span class='hl'>molecular signals</span>.",
@@ -119,6 +116,9 @@
     "Blood exchange cuts severe <span class='hl'>Sickle Cell</span> risk by 34%",
     "Where to find biotech jobs",
     "DAAD: fully-funded study in Germany",
-    "How NIH <span class='hl'>grant cuts</span> reshape biomedical research"
+    "How NIH <span class='hl'>grant cuts</span> reshape biomedical research",
+    "Rewiring Cellular Signaling Without Losing Catalysis",
+    "EMBO fellowships & practical courses",
+    "Four mutations <span class='hl'>rewire</span> cell signaling without losing catalysis"
   ]
 }
