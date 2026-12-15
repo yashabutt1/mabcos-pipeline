@@ -875,6 +875,21 @@
       "type": "reel",
       "caption": "Most protein engineers assume that mutating an enzyme's active site is the only way to alter its downstream cellular signaling.\n\nRecent structural biology findings demonstrate that just four subtle amino acid substitutions can drastically alter a protein's interactome and signaling outcomes while leaving its core catalytic turnover rate completely intact. This phenomenon highlights how allostery and interaction surfaces can be manipulated independently of enzymatic output.\n\nFor researchers designing synthetic circuits or targeted therapeutics, this decoupling offers a powerful new strategy. Instead of risking total loss of function when trying to block a pathological signaling cascade, scientists can potentially target these peripheral interaction motifs to redirect cell fate with surgical precision.\n\nHow might this structural decoupling change your approach to designing targeted therapeutics?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/12/261207182451.htm\n\nTag someone who'd want to see this.\n\n#Biochemistry #CellSignaling #ProteinEngineering",
       "file_id": "BAACAgEAAxkDAAIBhGsgL3kPCRk_63pajAICyJgBiVSiAAJqCgACyg0BRdVPNG4R2SkLPQQ"
+    },
+    "2026-12-15-0423/card_1.png": {
+      "type": "card",
+      "caption": "Export farms are losing deals over chemical residues \u2014 and biology has the fix\n\nBiopesticides help farms meet residue-free export rules. Growing demand, few local makers. Could this work where you are?\n\nTag someone who'd want to see this.\n\n#biopesticide #agritech #biotechnology",
+      "file_id": "AgACAgEAAxkDAAIBhWsgwOaTKHeQ1RxONyKNBGkln7-xAAKIDGsbyg0JRdH6Xlo1WJ6YAQADAgADdwADPQQ"
+    },
+    "2026-12-15-0423/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBYGsaOFhR9X5rvU_mix6IsEJUrZnMAAKHDWsbsKLQRNNMbSP_FnbLAQADAgADdwADPQQ"
+    },
+    "2026-12-15-0423/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Why Plasmodium vivax has remained a massive drug development bottleneck.\n\nUnlike Plasmodium falciparum, P. vivax forms dormant liver-stage parasites called hypnozoites that can trigger clinical relapses weeks or months after the initial infection is cleared. Testing interventions against this latent reservoir has historically been difficult because continuous in vitro culture systems for the blood stage are limited, and animal models do not fully replicate human liver biology.\n\nRecent experimental infection models developed by teams at the University of Oxford and Radboud University now allow researchers to study both primary infection and relapse dynamics with greater precision. By refining controlled human infection models and advanced cellular platforms, scientists can evaluate transmission-blocking vaccines and anti-hypnozoite compounds like primaquine and tafenoquine analogs much faster.\n\nFor researchers entering translational parasitology, mastering these complex infection platforms is becoming critical for accelerating vaccine candidates through preclinical phases. What experimental model do you find most challenging to replicate in your lab?\n\n\ud83d\udd17 https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/\n\nFollow @innovationthroughbiotech for more.\n\n#Biotechnology #Parasitology #InfectiousDisease",
+      "file_id": "BAACAgEAAxkDAAIBh2sgwOjxYdBSfZyKoWEQI54rFI1bAAKJBgACyg0JRaBE17Hc0aSXPQQ"
     }
   }
 }
