@@ -945,6 +945,21 @@
       "type": "reel",
       "caption": "When personal diagnosis collides with professional bench research, the scientific questions change entirely.\n\nFor Dr. Jennifer Guerriero at Brigham and Women's Hospital and Harvard Medical School, studying breast cancer isn't just an academic pursuit\u2014it is deeply personal. Her lab focuses on the tumor microenvironment, specifically investigating how tumor-associated macrophages (TAMs) transition from anti-tumor phenotypes to pro-tumor promoters that suppress cytotoxic T-cell responses.\n\nIn many solid tumors, macrophage polarization is hijacked by cytokine signaling cascades (like CSF-1 and IL-10), effectively creating an immunosuppressive shield around malignant cells. Understanding these receptor-ligand dynamics at the molecular level is critical for designing targeted immunotherapies that can re-educate these innate immune cells rather than simply depleting them.\n\nHow does your current research intersect with your personal or lived experiences in science?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/12/fighting-breast-cancer-personally-and-in-the-lab/\n\nShare it with someone who'd find it useful.\n\n#BreastCancerResearch #TumorMicroenvironment #Immunology",
       "file_id": "BAACAgEAAxkDAAIBkmsiOuUKVFxzfBOzP3Hwjg2f2JkYAAKLCAACr54RRfZCkFPr9T6jPQQ"
+    },
+    "2026-12-16-1347/card_1.png": {
+      "type": "card",
+      "caption": "Engineers are now writing genetic code the way programmers write software\n\nSynthetic biology designs genetic circuits so cells make drugs, sense toxins, or build materials. Science fiction becoming lab routine. Excited or wary?\n\nFollow @innovationthroughbiotech for more.\n\n#syntheticbiology #biotechnology #bioengineering",
+      "file_id": "AgACAgEAAxkDAAIBk2silo2WOOrocNrKMXdHsHd5lpJiAAJuDmsbr54RRWOl_HaG1OWdAQADAgADdwADPQQ"
+    },
+    "2026-12-16-1347/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBYGsaOFhR9X5rvU_mix6IsEJUrZnMAAKHDWsbsKLQRNNMbSP_FnbLAQADAgADdwADPQQ"
+    },
+    "2026-12-16-1347/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Your individual uniqueness is encoded in just three million base pairs.\n\nWhile the human genome spans approximately 3.1 billion base pairs, shared human genetics account for 99.9% of that sequence across any two unrelated individuals. The remaining 0.1% difference amounts to roughly 3 to 4 million single nucleotide polymorphisms (SNPs), small insertions, and structural variants. These are the genetic coordinates where populations diverge, disease susceptibilities shift, and phenotypic diversity takes physical form.\n\nMost of these variations reside in non-coding regions\u2014introns, promoters, and intergenic spaces\u2014acting as regulatory dials rather than structural switches. However, when a variant hits an exon or a splice site, it can drastically alter protein conformation or expression levels. High-throughput genotyping arrays and whole-genome sequencing (WGS) target these exact loci using algorithms like GATK (Genome Analysis Toolkit) to call variants against reference assemblies such as GRCh38.\n\nFor bioinformaticians and researchers, filtering this massive variance matrix requires rigorous statistical pipelines to separate neutral passenger mutations from functional drivers of disease. Understanding how to query and annotate these variants using tools like Ensembl Variant Effect Predictor (VEP) is a core competency for modern genomic analysis.\n\nSource: International HapMap Project / 1000 Genomes Project. Would you prioritize whole-genome sequencing over targeted panels for your next research project?\n\n#genomics #bioinformatics #biotechnology",
+      "file_id": "BAACAgEAAxkDAAIBlWsilpCqo2UxLjIqEnQHkgVH7mU9AAK1CAACr54RRf3wFZYPUF99PQQ"
     }
   }
 }
