@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Scientists can now <span class='hl'>program cells</span> like computers.",
-    "mRNA doesn't change your DNA.",
-    "AI Flags Weak Drug Candidates Sooner",
     "mRNA doesn't change your DNA.",
     "NGS Data: Beyond the Sequencer",
     "Reading a human genome once cost <span class='hl'>$3 billion</span>.",
@@ -119,6 +116,9 @@
     "Personal diagnosis fuels <span class='hl'>breast cancer</span> breakthrough",
     "Additive-free lyophilization of balloon flower root-derived\u2026",
     "EMBO fellowships & practical courses",
-    "Turning human <span class='hl'>hair</span> into conductive EEG electrodes"
+    "Turning human <span class='hl'>hair</span> into conductive EEG electrodes",
+    "AlphaFold solved protein structure, but it missed biology's real bottleneck.",
+    "DAAD: fully-funded study in Germany",
+    "How personal <span class='hl'>diagnosis</span> drives precision oncology research"
   ]
 }
