@@ -1,8 +1,5 @@
 {
   "titles": [
-    "DAAD: fully-funded study in Germany",
-    "Essential Genes: Not as <span class='hl'>protected</span> as we thought?",
-    "iGEM: the world synthetic biology contest",
     "An ER doctor became a hospital's first <span class='hl'>AI engineer</span>.",
     "Mesh Woven Into Heart Tissue Harvests Energy From Motion",
     "Erasmus Mundus joint master's",
@@ -119,6 +116,9 @@
     "iGEM: the world synthetic biology contest",
     "Can <span class='hl'>40 Hz</span> light slow Alzheimer's?",
     "Erasmus Mundus joint master's",
-    "Lab-grown <span class='hl'>organoids</span> mimic real organs."
+    "Lab-grown <span class='hl'>organoids</span> mimic real organs.",
+    "AlphaFold solved protein folding, but structures are dead data.",
+    "iGEM: the world synthetic biology contest",
+    "Can 40 Hz light waves really slow <span class='hl'>Alzheimer's</span>?"
   ]
 }
