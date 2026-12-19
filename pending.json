@@ -1090,6 +1090,16 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Essential Cell Biology \u2014 The kind of resource that pays for itself in saved hours \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/1324033355/?tag=ynb0ec-20"
+    },
+    "2026-12-19-1347/card_1.png": {
+      "type": "card",
+      "caption": "iGEM lets students build real synthetic-biology projects \u2014 and it's a standout on any CV\n\niGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? \ud83d\udc47\n\n\ud83d\udd17 igem.org\n\nFollow @innovationthroughbiotech for more.\n\n#igem #syntheticbiology #competition",
+      "file_id": "AgACAgEAAxkDAAIBm2sjpENRR-aY9ttUe6gsw-M9XS0wAAI6EGsb2lghRfPEAT9UTi6eAQADAgADdwADPQQ"
+    },
+    "2026-12-19-1347/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Solid tumors defeat conventional CAR-T therapies by shutting down T cell infiltration and hiding behind immunosuppressive microenvironments.\n\nTo counter this, researchers are turning upstream to antigen-presenting cells. By engineering type 1 conventional dendritic cells (cDC1s) with chimeric antigen receptors (CARs), the therapy actively homes in on tumor antigens while retaining the professional APC capacity required to prime naive T cells. Unlike standard CAR-T cells that can exhaust or face antigen escape, CAR-DC1s orchestrate a polyclonal endogenous immune response, recruiting both CD4+ helper and CD8+ cytotoxic T cells directly into the tumor core without observed systemic toxicity in preclinical murine models.\n\nFor bioinformatics and immunology researchers, this shift highlights a crucial design principle: targeting the orchestrator of the immune response rather than just the effector cell. As spatial transcriptomics maps out these tumor microenvironments, designing combinatorial therapies that leverage dendritic cell activation will likely define the next generation of solid tumor treatments.\n\nWhat limiting factor of the tumor microenvironment do you think dendritic cell therapies are best positioned to overcome?\n\n\ud83d\udd17 https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/\n\nTag someone who'd want to see this.\n\n#Immunotherapy #CancerResearch #Biotechnology",
+      "file_id": "BAACAgEAAxkDAAIBsWsmixTZIFIznm5iE4ceynXXZEu5AAJ9CQACPpU5RXRyn0V-dm6YPQQ"
     }
   }
 }
