@@ -1135,6 +1135,16 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Biological Sequence Analysis (Durbin) \u2014 The kind of resource that pays for itself in saved hours \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/0521629713/?tag=ynb0ec-20"
+    },
+    "2026-12-20-1400/card_1.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBtmsnllFuaWRzpUo6MYumAAE551k1ygAC0AxrG69aQUXw3PbJ9ahObAEAAwIAA3cAAz0E"
+    },
+    "2026-12-20-1400/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Engineered mammalian cells now process multi-input Boolean logic before deciding to manufacture therapeutics.\n\nSynthetic biology has moved past single gene insertions into full computational circuit design. By borrowing transcriptional regulators like tetracycline-inducible promoters and combining them with recombinases such as Cre-lox, researchers build biological AND, OR, and NOT gates directly inside living cells. The mechanism relies on orthogonally tuned promoters where transcription factors only initiate RNA polymerase assembly when specific metabolite or protein inputs are simultaneously present.\n\nBuilding reliable circuits requires mitigating host cell resource competition and metabolic burden. When an engineered plasmid usurps more than 15 percent of the host's ribosomal capacity, growth rate collapses and circuit dynamics fail due to cellular stress responses. To solve this, bioinformaticians use tools like Cello\u2014a Verilog-to-genetic-circuit compiler\u2014to automatically design DNA sequences that minimize toxicity and crosstalk while predicting output protein yields with high fidelity.\n\nFor researchers entering the field, mastering combinatorial optimization and standard biological parts (like those in the Registry of Standard Biological Parts or SBOL standards) is becoming as essential as traditional cloning. This shift transforms cellular manufacturing from empirical trial-and-error into predictable bioprocess engineering.\n\nHave you ever programmed a genetic circuit using an automated design tool like Cello?\n\nShare it with someone who'd find it useful.\n\n#syntheticbiology #bioinformatics #biotechnology",
+      "file_id": "BAACAgEAAxkDAAIBumsn37OLC6rIBHKaZLOv6aSMRBxKAAKiCAACr1pBRT1vzLppXBvdPQQ"
     }
   }
 }
