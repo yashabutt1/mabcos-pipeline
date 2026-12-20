@@ -1115,6 +1115,26 @@
       "type": "reel",
       "caption": "At 158\u00b0F (70\u00b0C), cellular proteins typically denature and lipid bilayers liquefy beyond repair.\n\nYet a newly documented amoeba thriving in California's volcanic hot springs reproduces at 145\u00b0F and survives even higher spikes by encysting into a resilient protective layer. For eukaryotic cells\u2014which rely on complex internal membrane-bound organelles and intricate cytoskeletal networks\u2014such temperatures present a monumental thermodynamic challenge. \n\nTo maintain structural integrity, thermotolerant eukaryotes often deploy specialized molecular chaperones (like enhanced heat-shock proteins) and alter their membrane lipid composition, increasing saturated fatty acid ratios to reduce fluidity at extreme heat. Researchers are sequencing its genome to uncover the exact adaptations protecting its chromatin and replication machinery from thermal collapse.\n\nWhat structural modifications in eukaryotic membranes do you think are most critical for surviving extreme thermophily?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/12/261211205703.htm\n\nShare it with someone who'd find it useful.\n\n#Biochemistry #Microbiology #ExtremeBiology",
       "file_id": "BAACAgEAAxkDAAIBtGsm1RAkqatsJrRvzg-2DdlMT3thAAKYCQACPpU5RR8K-vvyfsMNPQQ"
+    },
+    "2026-12-20-0847/card_1.png": {
+      "type": "card",
+      "caption": "Over 90 percent of single-cell RNA sequencing data suffers from severe drop-out artifacts.\n\nThis technical limitation occurs because reverse transcription efficiency in droplet microfluidics typically captures only 10 to 20 percent of mRNA molecules present in a single cell. When a transcript goes undetected, it registers as a false zero in the expression matrix, heavily skewing downstream trajectory inference and clustering analyses.\n\nTo correct this without inventing biological signal, bioinformaticians increasingly utilize matrix imputation algorithms like SAVER or MAGIC. These tools borrow statistical strength from similar cells or gene networks to recover missing values, but over-imputation risks smoothing out genuine biological heterogeneity and creating artifacts.\n\nFor researchers building pipelines, understanding the boundary between technical drop-out and true transcriptional silence is critical for valid biomarker discovery. Always run sensitivity analyses on your imputed matrices before publishing differential expression results.\n\nWhich sequencing platform do you primarily rely on for your current workflow?\n\nFollow @innovationthroughbiotech for more.\n\n#bioinformatics #singlecell #transcriptomics",
+      "file_id": "AgACAgEAAxkDAAIBtWsnlk8rSe05ag0wdYcajnTESCTYAALPDGsbr1pBRYg8MMTttFuVAQADAgADdwADPQQ"
+    },
+    "2026-12-20-0847/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBtmsnllFuaWRzpUo6MYumAAE551k1ygAC0AxrG69aQUXw3PbJ9ahObAEAAwIAA3cAAz0E"
+    },
+    "2026-12-20-0847/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Most food spoilage studies look at individual bacterial strains, but real microbiomes operate as complex metabolic networks.\n\nRecent multi-omics approaches published in Nature journals combine metagenomics, meta-transcriptomics, and metabolomics to track how food-associated microbial communities interact in real-time. Instead of just identifying which species are present via 16S rRNA sequencing, researchers can now measure active gene expression and small-molecule metabolite production. This allows bioengineers to pinpoint exact spoilage pathways and identify native protective metabolites produced by lactic acid bacteria.\n\nFor bioinformaticians and microbiologists, this shift means moving from static taxonomy to functional systems biology. By mapping pathway fluxes using tools like HUMAnN3 or Pathview, researchers can design targeted bio-preservation strategies\u2014such as precision consortia or engineered bacteriocins\u2014that inhibit pathogens without altering food texture or gut compatibility.\n\nHow are you currently handling multi-omics data integration in your microbial ecology projects?\n\n\ud83d\udd17 https://www.nature.com/articles/s41538-026-01342-0\n\n#MultiOmics #FoodMicrobiome #Bioinformatics",
+      "file_id": "BAACAgEAAxkDAAIBt2snllKLeiyD2pO8mvw1zzIUflvfAAJTCAACr1pBRXdTFErh2hJmPQQ"
+    },
+    "2026-12-20-0847/products/0521629713": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda Biological Sequence Analysis (Durbin) \u2014 The kind of resource that pays for itself in saved hours \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/0521629713/?tag=ynb0ec-20"
     }
   }
 }
