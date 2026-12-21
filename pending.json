@@ -1180,6 +1180,21 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Bioinformatics Data Skills (Vince Buffalo) \u2014 A solid pick for anyone serious about the life sciences \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/1449367372/?tag=ynb0ec-20"
+    },
+    "2026-12-21-1729/card_1.png": {
+      "type": "card",
+      "caption": "Enzyme engineering has finally made chemical plastic recycling cheaper than virgin petrochemical production.\n\nFor decades, industrial biocatalysis hit a wall when attempting to degrade recalcitrant polymers like PET because wild-type enzymes lacked the thermal stability and catalytic turnover rates required for continuous-flow bioreactors. Recent structural biology breakthroughs have unlocked mutant cutinases capable of operating at industrial scales, breaking down post-consumer colored and opaque trays into pure monomers in under 10 hours with over 90 percent recovery efficiency.\n\nFor early-career biotechnologists and bioinformaticians, this shift moves enzyme design from academic curiosity to core industrial infrastructure. Companies are no longer just screening natural libraries; they are using computational ancestral sequence reconstruction and molecular dynamics simulations to engineer thermal tolerance directly into active sites.\n\nIf you are building computational skills, master Rosetta or OpenMM for protein-ligand docking to understand how mutations alter transition-state binding energies in polymer-degrading enzymes.\n\nWould you prefer to work on computational enzyme design or upstream fermentation scale-up?\n\nTag someone who'd want to see this.\n\n#biotech #syntheticbiology #biochemistry",
+      "file_id": "AgACAgEAAxkDAAIBwmspYivucQXv8EXppO8oLLKKsaJDAAIbDWsbr1pJRaPDCkhjQKMaAQADAgADdwADPQQ"
+    },
+    "2026-12-21-1729/card_2.png": {
+      "type": "card",
+      "caption": "iGEM lets students build real synthetic-biology projects \u2014 and it's a standout on any CV\n\niGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? \ud83d\udc47\n\n\ud83d\udd17 igem.org\n\nFollow @innovationthroughbiotech for more.\n\n#igem #syntheticbiology #competition",
+      "file_id": "AgACAgEAAxkDAAIBm2sjpENRR-aY9ttUe6gsw-M9XS0wAAI6EGsb2lghRfPEAT9UTi6eAQADAgADdwADPQQ"
+    },
+    "2026-12-21-1729/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Even though mice cannot regrow lost limbs, their adult limb cells retain active homologous pathways once thought exclusive to salamanders.\n\nRecent spatial transcriptomics and single-cell RNA sequencing mapping adult mouse and axolotl limbs have revealed a deeper evolutionary conservation of limb-patterning genes than previously understood. While axolotls form a specialized blastema\u2014a mass of dedifferentiated, highly proliferative progenitor cells\u2014mice activate overlapping transcriptional networks during wound healing that stall short of full morphogenesis.\n\nFor researchers in regenerative medicine, this is a significant shift in focus. The bottleneck in mammalian regeneration is not a complete absence of the genetic toolkit, but rather how these genes are regulated, suppressed, or prematurely terminated into fibrotic scar tissue. Understanding why the murine circuit halts while the axolotl circuit progresses could eventually inform novel therapies for human tissue repair.\n\nWhat transcription factors or epigenetic regulators do you think are most critical for keeping progenitor cells in a plastic, blastema-like state?\n\n\ud83d\udd17 https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/\n\nShare it with someone who'd find it useful.\n\n#RegenerativeMedicine #SingleCellRNAseq #AxolotlGenetics",
+      "file_id": "BAACAgEAAxkDAAIBxGspYi5Ux6V3e79NdEFFK4HChhZWAAJeCQACr1pJRfm1aEkmi2a0PQQ"
     }
   }
 }
