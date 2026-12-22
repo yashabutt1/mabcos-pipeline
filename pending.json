@@ -1225,6 +1225,16 @@
       "type": "product",
       "fb_message": "\ud83d\udcda The Code Breaker \u2014 CRISPR & Jennifer Doudna (Isaacson) \u2014 The kind of resource that pays for itself in saved hours \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/1982115866/?tag=ynb0ec-20"
+    },
+    "2026-12-22-1530/card_1.png": {
+      "type": "card",
+      "caption": "Erasmus Mundus will fund a master's across multiple European universities \u2014 including bioinformatics\n\nErasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? \ud83d\udc47\n\n\ud83d\udd17 erasmus-mundus\n\nFollow @innovationthroughbiotech for more.\n\n#erasmusmundus #scholarship #bioinformatics",
+      "file_id": "AgACAgEAAxkDAAIBnmsj9s7g7odnTkAghQicNoCzluq1AAL2Emsb2lghRVO0nvmLsYnTAQADAgADdwADPQQ"
+    },
+    "2026-12-22-1530/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Ancient introgression shaped modern human genomes in ways we are only beginning to quantify.\n\nWhen modern humans migrated out of Africa roughly 60,000 years ago, they interbred with Neanderthals. As Harvard geneticist David Reich and other population geneticists have shown, non-African genomes retain about 1 to 2 percent Neanderthal DNA. But this retention isn't uniform across the genome; natural selection actively purged many archaic alleles because they reduced organismal fitness, while retaining others\u2014particularly those related to immune defense and keratin production in skin\u2014that provided adaptive advantages in new Eurasian environments.\n\nTo study this, bioinformaticians use admixture mapping and linkage disequilibrium analysis to identify introgressed segments that deviate significantly from neutral mutation expectations. By comparing modern SNP arrays against high-coverage archaic genomes sequenced from fossil remains, researchers can reconstruct archaic haplotype blocks and track how natural selection operated on non-coding regulatory regions over millennia.\n\nHow do you think researchers account for ancestral population substructure when calculating introgression rates in modern cohorts?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/why-do-so-many-people-have-neanderthal-dna/\n\nTag someone who'd want to see this.\n\n#Genomics #Bioinformatics #EvolutionaryBiology",
+      "file_id": "BAACAgEAAxkDAAIBzGsql7PK1t1ela_qz-Qb0fb1m0lGAALcDAACRRhQRcGTSxocjepzPQQ"
     }
   }
 }
