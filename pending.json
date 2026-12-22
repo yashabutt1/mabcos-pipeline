@@ -1210,6 +1210,21 @@
       "type": "reel",
       "caption": "Treating metabolic disease usually means using pharmacology to shift systemic biochemistry\u2014regulating insulin signaling, slowing gastric emptying via GLP-1 receptor agonists, or inhibiting hepatic gluconeogenesis.\n\nEngineers and biophysicists are testing a fundamentally different paradigm: direct electrochemical remediation. Instead of asking cellular machinery to process excess glucose, a coin-sized, wirelessly powered subcutaneous implant uses localized catalytic reactions at an electrode surface. By applying a precise, controlled electrical potential, the device drives the oxidation of glucose into harmless organic acids (such as gluconic acid), leveraging enzymatic or non-enzymatic noble metal catalysts directly within the interstitial fluid or vascular interface.\n\nThis electro-enzymatic approach eliminates the pharmacokinetic lag times and off-target receptor effects typical of systemic small molecules and biologics. Designing such implants requires solving major biofouling hurdles, preventing local pH shifts, and ensuring biocompatibility over long implantation windows. \n\nHow do you think we can optimize long-term electrode stability against protein adsorption in vivo?\n\n\ud83d\udd17 https://spectrum.ieee.org/type-2-diabetes-electroceutical-implant\n\nTag someone who'd want to see this.\n\n#BiomedicalEngineering #Electrochemistry #Bioelectronics",
       "file_id": "BAACAgEAAxkDAAIBx2sppm7yZqgCUl2NcqAMtairErRKAAIbCQACRRhIRdsOYfLsjulCPQQ"
+    },
+    "2026-12-22-0938/card_1.png": {
+      "type": "card",
+      "caption": "Erasmus Mundus will fund a master's across multiple European universities \u2014 including bioinformatics\n\nErasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? \ud83d\udc47\n\n\ud83d\udd17 erasmus-mundus\n\nFollow @innovationthroughbiotech for more.\n\n#erasmusmundus #scholarship #bioinformatics",
+      "file_id": "AgACAgEAAxkDAAIBnmsj9s7g7odnTkAghQicNoCzluq1AAL2Emsb2lghRVO0nvmLsYnTAQADAgADdwADPQQ"
+    },
+    "2026-12-22-0938/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Cassava pulp is a fibrous industrial byproduct, but fungal solid-state fermentation can transform its nutritional profile for ruminant feed.\n\nWhen processing cassava starch, vast quantities of fibrous pulp rich in cellulose and lignin are left behind, alongside low crude protein content. To make this byproduct viable as livestock feed, researchers mixed it with *Indigofera zollingeriana*\u2014a high-protein forage legume\u2014and inoculated the mixture with *Aspergillus niger*. \n\n*Aspergillus niger* is a filamentous fungus that secretes extracellular cellulases, xylanases, and pectinases. During the ensiling process, these fungal enzymes hydrolyze complex plant cell wall carbohydrates into simpler, accessible sugars while simultaneously increasing the true protein content through fungal biomass accumulation. In rumen simulation models, this pre-treatment shifts volatile fatty acid profiles and enhances dry matter digestibility without requiring expensive chemical additives.\n\n\ud83d\udd17 https://www.nature.com/articles/s41598-026-85253-w\n\nTag someone who'd want to see this.\n\n#Biotechnology #Microbiology #AnimalNutrition",
+      "file_id": "BAACAgEAAxkDAAIByWsqRUVyBeBDx_eeyNmyEK_4WoI0AAKlDAACRRhQRRok3JovkSxlPQQ"
+    },
+    "2026-12-22-0938/products/1982115866": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda The Code Breaker \u2014 CRISPR & Jennifer Doudna (Isaacson) \u2014 The kind of resource that pays for itself in saved hours \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/1982115866/?tag=ynb0ec-20"
     }
   }
 }
