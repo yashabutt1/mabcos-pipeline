@@ -1305,6 +1305,21 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Unisex Lab Coat \u2014 A solid pick for anyone serious about the life sciences \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/B0CX9SQX3X/?tag=ynb0ec-20"
+    },
+    "2026-12-24-1521/card_1.png": {
+      "type": "card",
+      "caption": "Most eukaryotic secretory proteins are targeted to membranes before translation even finishes.\n\nCo-translational translocation relies on the Signal Recognition Particle (SRP), a ribonucleoprotein complex that halts elongation when it recognizes an N-terminal hydrophobic signal sequence. SRP binds both the nascent peptide and the ribosome, shifting the entire complex to the Sec61 translocon channel on the endoplasmic reticulum membrane by engaging the SRP receptor.\n\nIn contrast, proteins destined for the mitochondrial matrix, peroxisomes, or nucleus are synthesized on free cytosolic ribosomes and imported post-translationally using dedicated chaperones like Hsp70 and specific translocases (TOM/TIM complexes in mitochondria). The energetic cost and folding requirements dictate which pathway a cell utilizes.\n\nFor bioinformaticians designing recombinant expression vectors or studying signal peptides, missing these N-terminal localization sequences often leads to inclusion bodies rather than soluble, properly folded extracellular yields in heterologous hosts.\n\nWhich transport route does your current expression system target?\n\nFollow @innovationthroughbiotech for more.\n\n#biochemistry #molecularbiology #biotechnology",
+      "file_id": "AgACAgEAAxkDAAIB22stOJCXS1s6tDbngtHSYWa2Qa6OAAI7DWsbhG1oRRTIe_OygtinAQADAgADdwADPQQ"
+    },
+    "2026-12-24-1521/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAIBqmsliVCUU_v2PS6NEe_q2dYLHW_TAALjEGsb2lgxRZvFNOhtUA22AQADAgADdwADPQQ"
+    },
+    "2026-12-24-1521/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "When undergraduate research moves past standard assays into actual structural protein engineering.\n\nAt Stanford, bioengineering student Brian Bahr Goldshtein focused his research on SIRT7, a member of the sirtuin family of NAD+-dependent deacetylases. In many solid tumors, including lung carcinoma, SIRT7 is dysregulated, often acting as an oncogenic driver by deacetylating specific histone and non-histone substrates to promote cellular proliferation and survival.\n\nBy engineering variant SIRT7 proteins, researchers can systematically map which catalytic domains dictate its interaction with chromatin and downstream apoptotic pathways. Protein engineering at this level\u2014whether via site-directed mutagenesis or rational design\u2014allows scientists to dissect loss-of-function versus gain-of-function phenotypes with single-residue precision, moving far beyond correlation to establish direct causal mechanisms in oncogenesis.\n\nHow do you approach designing mutant controls for your own protein expression assays?\n\n\ud83d\udd17 https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/\n\nTag someone who'd want to see this.\n\n#ProteinEngineering #Biochemistry #CancerResearch",
+      "file_id": "BAACAgEAAxkDAAIB3WstOJPjTqUa6On0M0AvG4dKS-XSAAJXCQAChG1oRfUVKTjI8TYePQQ"
     }
   }
 }
