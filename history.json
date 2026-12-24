@@ -1,7 +1,5 @@
 {
   "titles": [
-    "Finding hidden genes with <span class='hl'>k-mer</span> counting",
-    "Bioinformatics should be mandatory in every biology degree",
     "EMBO fellowships & practical courses",
     "Does <span class='hl'>cryostorage</span> quietly rewrite your cell lines?",
     "The DNA in one cell is 2 metres long",
@@ -119,6 +117,8 @@
     "Why deficient <span class='hl'>pollen diets</span> destroy honeybee colonies",
     "Which cellular compartment handles co-translational protein targeting in eukaryotes?",
     "DAAD: fully-funded study in Germany",
-    "How one undergraduate engineered <span class='hl'>SIRT7</span> proteins to study cancer."
+    "How one undergraduate engineered <span class='hl'>SIRT7</span> proteins to study cancer.",
+    "DAAD: fully-funded study in Germany",
+    "IEEE Spectrum maps out the future of <span class='hl'>biomedicine</span>"
   ]
 }
