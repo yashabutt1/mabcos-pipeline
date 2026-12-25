@@ -1330,6 +1330,26 @@
       "type": "reel",
       "caption": "IEEE Spectrum just released its definitive review of biomedical engineering, and the convergence of devices, diagnostics, and novel delivery systems is reshaping translational research.\n\nThe 2026 coverage highlights a critical shift in the field: the friction between engineering breakthroughs and clinical translation is rapidly shrinking. On the hardware side, flexible electronics and wearable diagnostic platforms are moving past proof-of-concept into continuous, real-time physiological monitoring, generating the high-density biomarker datasets that modern bioinformatics pipelines rely on. Simultaneously, advancements in high-throughput testing and microfluidic screening are accelerating how preclinical candidates are validated before ever reaching in vivo models.\n\nFor researchers and graduate students entering this space, the takeaway is clear. The boundary lines between traditional molecular biology, electrical engineering, and computational data science are entirely dissolving. Building a competitive skill set now requires fluency in both wet-lab assay design and the downstream computational frameworks processing these complex biological signals.\n\nWhich engineering discipline do you think will drive the biggest clinical breakthrough next: microfluidic diagnostics or implantable neural interfaces?\n\n\ud83d\udd17 https://spectrum.ieee.org/top-biomedical-news-2026\n\nFollow @innovationthroughbiotech for more.\n\n#BiomedicalEngineering #Biotechnology #Bioinformatics",
       "file_id": "BAACAgEAAxkDAAIB32stgBwrjs4iLcBtAXb5cldHdlKTAAIYCAAChG1wRX1eR5pdTnkPPQQ"
+    },
+    "2026-12-25-0936/card_1.png": {
+      "type": "card",
+      "caption": "You share 98% of your genes with a chimpanzee \u2014 and 18% with a bacterium\n\nYou share ~98% of genes with chimps \u2014 and still 18% with a bacterium. Evolution's receipts. Which number surprised you?\n\nFollow @innovationthroughbiotech for more.\n\n#dna #evolution #genetics",
+      "file_id": "AgACAgEAAxkDAAIB4GsuOTSKPApqotQNhkhepWSp1ktJAAIPDWsbdQABcUV541o-Y5ETCwEAAwIAA3cAAz0E"
+    },
+    "2026-12-25-0936/card_2.png": {
+      "type": "card",
+      "caption": "iGEM lets students build real synthetic-biology projects \u2014 and it's a standout on any CV\n\niGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? \ud83d\udc47\n\n\ud83d\udd17 igem.org\n\nFollow @innovationthroughbiotech for more.\n\n#igem #syntheticbiology #competition",
+      "file_id": "AgACAgEAAxkDAAIBm2sjpENRR-aY9ttUe6gsw-M9XS0wAAI6EGsb2lghRfPEAT9UTi6eAQADAgADdwADPQQ"
+    },
+    "2026-12-25-0936/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Orthodontic relapse happens because alveolar bone remodeling outpaces collagen fiber reorganization.\n\nWhen braces come off, the periodontal ligament (PDL) and surrounding extracellular matrix retain mechanical memory, pulling teeth back toward their original positions. Recent translational reviews in Nature highlight how we can intercept this process biologically rather than mechanically.\n\nInstead of passive retainers, researchers are exploring targeted interventions: bisphosphonates to locally inhibit osteoclast-mediated bone resorption, photobiomodulation (low-level laser therapy) to accelerate osteoblast activity and collagen deposition, and bioactive hydrogel scaffolds that promote rapid extracellular matrix cross-linking in the stretched PDL space.\n\nFor researchers and biomaterials scientists, the engineering challenge lies in spatiotemporal delivery\u2014releasing anti-resorptive agents precisely at the tension/compression interfaces of the alveolar bone without systemic side effects.\n\nWhat targeted drug delivery system do you think holds the most promise for local bone remodeling control?\n\n\ud83d\udd17 https://www.nature.com/articles/s41368-026-00475-y\n\nShare it with someone who'd find it useful.\n\n#Biomaterials #BoneRemodeling #TissueEngineering",
+      "file_id": "BAACAgEAAxkDAAIB4msuOTd87yTTOd7ENle5mr3fTB1mAAKECgACdQABcUXKjiJ16tOXiz0E"
+    },
+    "2026-12-25-0936/products/B08TPQ1LFX": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda Nitrile Exam Gloves (box) \u2014 Worth a spot on your shelf if this is your field \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/B08TPQ1LFX/?tag=ynb0ec-20"
     }
   }
 }
