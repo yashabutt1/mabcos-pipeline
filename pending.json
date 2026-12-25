@@ -1350,6 +1350,16 @@
       "type": "product",
       "fb_message": "\ud83d\udcda Nitrile Exam Gloves (box) \u2014 Worth a spot on your shelf if this is your field \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
       "url": "https://www.amazon.com/dp/B08TPQ1LFX/?tag=ynb0ec-20"
+    },
+    "2026-12-25-1525/card_1.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIBtmsnllFuaWRzpUo6MYumAAE551k1ygAC0AxrG69aQUXw3PbJ9ahObAEAAwIAA3cAAz0E"
+    },
+    "2026-12-25-1525/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "A $12 million federal initiative is bringing quantum mechanics to computational biology.\n\nTraditional molecular dynamics simulations scale exponentially with system size, quickly overwhelming classical supercomputers when modeling complex protein conformations or enzyme active sites. By integrating quantum algorithms with artificial intelligence through the Genesis Mission, researchers at Harvard, MIT, and Cornell aim to bypass these computational bottlenecks.\n\nQuantum bits (qubits) leverage superposition and entanglement to evaluate vast conformational spaces simultaneously, rather than sequentially like binary transistors. When guided by machine learning optimization, hybrid quantum-classical architectures can theoretically accelerate molecular property prediction and drug discovery pipelines significantly.\n\nFor bioinformatics researchers and students entering the field, understanding how quantum annealing and variational quantum eigensolvers (VQE) interface with classical molecular modeling will be a critical interdisciplinary edge over the coming decade.\n\nWhat biological system do you think will benefit first from quantum simulation?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/\n\nShare it with someone who'd find it useful.\n\n#QuantumComputing #Bioinformatics #MachineLearning",
+      "file_id": "BAACAgEAAxkDAAIB5Wsuix9Q6z-JZ4c6-uSLaIeh0VxsAALLCAACdQABeUWfL2BYWIoPUz0E"
     }
   }
 }
