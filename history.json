@@ -1,8 +1,5 @@
 {
   "titles": [
-    "Rapid Pathogen ID From Blood Cultures",
-    "EMBO fellowships & practical courses",
-    "Engineering <span class='hl'>Spirulina</span> to produce active Vitamin B12",
     "AlphaFold2 solved structure prediction, but it created a validation crisis",
     "Erasmus Mundus joint master's",
     "AI redesigns enzymes to fight <span class='hl'>osteoarthritis</span>",
@@ -119,6 +116,9 @@
     "iGEM: the world synthetic biology contest",
     "Stopping <span class='hl'>orthodontic relapse</span> with bio-instructive materials",
     "EMBO fellowships & practical courses",
-    "Can <span class='hl'>quantum algorithms</span> solve complex biological folding?"
+    "Can <span class='hl'>quantum algorithms</span> solve complex biological folding?",
+    "Which bioinformatics algorithm is standard for local sequence alignment?",
+    "Erasmus Mundus joint master's",
+    "Can <span class='hl'>quantum</span> computing solve complex biological folding?"
   ]
 }
