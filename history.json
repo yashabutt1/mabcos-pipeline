@@ -1,8 +1,5 @@
 {
   "titles": [
-    "AlphaFold2 solved structure prediction, but it created a validation crisis",
-    "Erasmus Mundus joint master's",
-    "AI redesigns enzymes to fight <span class='hl'>osteoarthritis</span>",
     "AlphaFold solved protein structure, not protein function.",
     "Erasmus Mundus joint master's",
     "Degrading extracellular proteins <span class='hl'>inside</span> the lysosome",
@@ -119,6 +116,9 @@
     "Can <span class='hl'>quantum algorithms</span> solve complex biological folding?",
     "Which bioinformatics algorithm is standard for local sequence alignment?",
     "Erasmus Mundus joint master's",
-    "Can <span class='hl'>quantum</span> computing solve complex biological folding?"
+    "Can <span class='hl'>quantum</span> computing solve complex biological folding?",
+    "Overlooked Ovarian Structure Reshapes Reproductive Biology",
+    "iGEM: the world synthetic biology contest",
+    "Extracting <span class='hl'>antioxidants</span> from fruit waste to upgrade bread"
   ]
 }
