@@ -1425,6 +1425,21 @@
       "type": "reel",
       "caption": "When a blockbuster drug loses patent protection, a pharmaceutical company faces a severe revenue drop known as the 'patent cliff.'\n\nTo survive this loss of exclusivity, large enterprises rely on mergers and acquisitions (M&A) to absorb early-stage biotech assets that have already cleared clinical validation. Rather than pouring billions into unpredictable internal R&D from scratch, acquiring external pipelines allows established firms to buy de-risked molecular entities, particularly in high-demand fields like oncology and immunology. \n\nFor bioinformaticians and researchers, this shift changes how target discovery is valued. Companies aren't just buying a molecule; they are purchasing proprietary high-throughput screening data, AI-driven target validation platforms, and specialized biomarker datasets. Understanding how these corporate portfolio strategies intersect with R&D is an essential career edge for modern scientists.\n\nHow do you think early-stage biotech startups should balance developing their own pipelines versus seeking early acquisition?\n\n\ud83d\udd17 https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/\n\nTag someone who'd want to see this.\n\n#Biotech #Biopharma #DrugDiscovery",
       "file_id": "BAACAgEAAxkDAAIB8mswEnzVD47QXKI_gs4BGAsmniU8AALLCQACm4CBRZw0jW-Ue-XSPQQ"
+    },
+    "2026-12-27-0933/card_1.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAIB82sw23N7IloonA5kzQbChLu1tUv5AAJJD2sbm4CBRbFinbAXlYhnAQADAgADdwADPQQ"
+    },
+    "2026-12-27-0933/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "When Boston Children's Hospital opened a prompt engineering role in 2023, an ER doctor applied\u2014and got it.\n\nTranslating clinical reality into machine-readable architecture requires a rare intersection of domain expertise and computational logic. While general-purpose large language models struggle with nuanced patient histories, healthcare-specific deployment demands rigorous token structuring, context window optimization, and mitigation of hallucination risks in diagnostic pipelines. This transition highlights a growing career vector for scientists and clinicians: mastering prompt engineering not as a superficial text trick, but as a precise method for guiding neural networks through complex biomedical decision trees.\n\nFor researchers and early-career professionals entering health tech, bridging the gap between wet-lab or clinical data and computational modeling is one of the highest-leverage skills you can build today. Learning how models interpret domain-specific syntax allows you to build reliable extraction pipelines for electronic health records without writing code from scratch. How could domain-specific LLMs change how your lab handles unstructured data?\n\n\ud83d\udd17 https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai\n\n#ClinicalAI #BiomedicalInformatics #HealthTech",
+      "file_id": "BAACAgEAAxkDAAIB9Gsw23Wg22wCcydgy5ysLm2M4gLTAALxCgACm4CBRfZvpcMEZcQmPQQ"
+    },
+    "2026-12-27-0933/products/1464126119": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda Lehninger Principles of Biochemistry \u2014 A solid pick for anyone serious about the life sciences \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/1464126119/?tag=ynb0ec-20"
     }
   }
 }
