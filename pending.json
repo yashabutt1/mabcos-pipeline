@@ -1470,6 +1470,21 @@
       "type": "reel",
       "caption": "Stanford researchers just connected a marine lipid class to restored cognitive function in aged mammalian models.\n\nThe active molecules driving this reversal are plasmalogens\u2014a distinct class of ether phospholipids enriched in the myelin sheath and neuronal cell membranes. Unlike standard diacyl phospholipids, plasmalogens possess a vinyl-ether bond at the sn-1 position, making them potent endogenous antioxidants that protect membrane-bound proteins from oxidative stress. As we age, endogenous plasmalogen levels plummet, destabilizing lipid raft microdomains and impairing receptor signaling in the central nervous system.\n\nBy supplementing aged mice with plasmalogens isolated from ascidians (sea squirts), the Stanford team observed marked reductions in microglial activation\u2014the primary driver of chronic neuroinflammation\u2014alongside restored memory retention and stimulated neural progenitor proliferation. Because these lipids also modulate membrane fluidity and vesicle fusion, maintaining their pool directly impacts synaptic plasticity. For translational researchers, the challenge now lies in oral bioavailability and targeted blood-brain barrier delivery.\n\nHow does lipid raft composition influence membrane receptor signaling in your current research model?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/12/261221061308.htm\n\nShare it with someone who'd find it useful.\n\n#Neurodegeneration #Biochemistry #Lipidomics",
       "file_id": "BAACAgEAAxkDAAIB-2sxZcCNC7CfpNlwr8Vx_VFNgbE8AAKACgACm4CJRSrWLhgLA7kyPQQ"
+    },
+    "2026-12-28-1827/card_1.png": {
+      "type": "card",
+      "caption": "mRNA was built to make almost any protein \u2014 the vaccines were only the beginning\n\nmRNA is a programmable platform \u2014 instruct cells to make almost any protein. Cancer and rare-disease trials are next. Where do you think it goes?\n\nFollow @innovationthroughbiotech for more.\n\n#mrna #biotechnology #vaccines",
+      "file_id": "AgACAgEAAxkDAAIB_GsyqhMisIiC5mBVzmKZls6Te1whAAIvDWsbjVaQRXfxs2TrPCXpAQADAgADdwADPQQ"
+    },
+    "2026-12-28-1827/card_2.png": {
+      "type": "card",
+      "caption": "iGEM lets students build real synthetic-biology projects \u2014 and it's a standout on any CV\n\niGEM is the global synthetic biology competition: design a genetically engineered system, then present it at the international jamboree. Teams form every spring. Would you join one? \ud83d\udc47\n\n\ud83d\udd17 igem.org\n\nFollow @innovationthroughbiotech for more.\n\n#igem #syntheticbiology #competition",
+      "file_id": "AgACAgEAAxkDAAIB_WsyqhW5itSn4Ui6HRB1baUe1y_SAAIwDWsbjVaQRZYy8FwVMeDIAQADAgADdwADPQQ"
+    },
+    "2026-12-28-1827/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Human hair has always been the enemy of high-resolution electroencephalography.\n\nTraditional scalp EEG relies on gel-based electrodes that must make direct contact with the skin, meaning hair blocks signals, increases impedance, and distorts neurological readouts. To fix this, researchers are developing organic conductive dyes that coat individual hair shafts, turning the hair itself into a functional electrical pathway.\n\nThe chemistry hinges on conjugated oligomers and polymers that can bond with keratin while maintaining high electrical conductivity and biocompatibility. When applied to hair, these dyes form a conformal, low-impedance network that captures microvolt-level neural oscillations directly from the scalp surface without requiring invasive shaving or messy conductive pastes.\n\nThis material breakthrough bridges the gap between textile electronics and neuroengineering, opening new doors for non-invasive brain-computer interfaces (BCIs) and long-term neurological monitoring. How might this shift in electrode-skin interface design impact signal-to-noise ratios in ambulatory EEG?\n\n\ud83d\udd17 https://spectrum.ieee.org/hair-dye-eeg-electroencephalography\n\nShare it with someone who'd find it useful.\n\n#BiomedicalEngineering #Neurotech #Biomaterials",
+      "file_id": "BAACAgEAAxkDAAIB_msyqhe-iFrSbwIpCQy4WG-DTuoJAAIBCAACjVaQRZbEcDxus4ePPQQ"
     }
   }
 }
