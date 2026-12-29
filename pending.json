@@ -1510,6 +1510,21 @@
       "type": "reel",
       "caption": "When Boston Children\u2019s Hospital opened a prompt engineering role in 2023, an active emergency room physician applied and got the job.\n\nDinesh Rai\u2019s transition highlights a growing convergence between clinical practice and computational biology. Large language models (LLMs) trained on biomedical literature and electronic health records require domain expertise that standard software engineers often lack. While general prompt engineering focuses on syntax and token optimization, clinical prompt engineering demands a deep understanding of pathophysiology, diagnostic reasoning, and biomedical nomenclature to mitigate hallucination risks.\n\nFor researchers and students, this intersection offers a distinct career edge. Bridging wet-lab biology or clinical medicine with informatics skills like Python, R, and API-based model fine-tuning positions you uniquely in translational bioinformatics. Understanding how transformer architectures process clinical text allows you to build reliable extraction pipelines for unstructured patient data, moving beyond basic prompt design into rigorous model evaluation.\n\nHow can early-career scientists best combine clinical domain knowledge with computational skills without needing a second full degree?\n\n\ud83d\udd17 https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai\n\nShare it with someone who'd find it useful.\n\n#Biotechnology #Bioinformatics #ClinicalAI",
       "file_id": "BAACAgEAAxkDAAICA2szhpVgetCa_n9o34ISR3EluwrkAAKDCAACjVaYRSdlTHICrA86PQQ"
+    },
+    "2026-12-29-1610/card_1.png": {
+      "type": "card",
+      "caption": "Every biology student should have to write at least one line of code before they graduate\n\nThe modern lab runs on sequencing data, not just pipettes \u2014 yet most degrees still treat coding as optional. Students who can't analyze their own data end up dependent on whoever can.\n\nWhere do you stand?\n\nFollow @innovationthroughbiotech for more.\n\n#bioinformatics #stem #biotechnology",
+      "file_id": "AgACAgEAAxkDAAICBGsz27IQOPl62bGZggziwu6uWtzTAAIEDWsbpt6hRS9n2S1Ktg4bAQADAgADdwADPQQ"
+    },
+    "2026-12-29-1610/card_2.png": {
+      "type": "card",
+      "caption": "Erasmus Mundus will fund a master's across multiple European universities \u2014 including bioinformatics\n\nErasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? \ud83d\udc47\n\n\ud83d\udd17 erasmus-mundus\n\nFollow @innovationthroughbiotech for more.\n\n#erasmusmundus #scholarship #bioinformatics",
+      "file_id": "AgACAgEAAxkDAAIB-msxZb74QJZuilzWScF51D9-vRr5AAKfDmsbm4CJRTPUMzDCn06aAQADAgADdwADPQQ"
+    },
+    "2026-12-29-1610/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Why classical computers struggle to simulate large biomolecules.\n\nClassical algorithms scale exponentially when calculating quantum-mechanical interactions across large multi-subunit protein complexes. Even petascale supercomputers approximate electron correlation using density functional theory (DFT), which hits a computational ceiling when modeling transition states or catalytic mechanisms accurately.\n\nThe newly funded initiative under the Genesis Mission aims to bridge this gap by coupling quantum processing units (QPUs) with machine learning surrogates. Instead of running brute-force exact diagonalizations, hybrid quantum-classical algorithms like the Variational Quantum Eigensolver (VQE) can potentially map ground-state molecular energies with polynomial scaling. For bioinformaticians and computational chemists, this means transitioning from statistical approximations to exact quantum-level simulations of enzyme active sites.\n\nHow might quantum-accelerated simulations change how we approach de novo drug design in the next decade?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/\n\nTag someone who'd want to see this.\n\n#QuantumComputing #ComputationalBiology #StructuralBiology",
+      "file_id": "BAACAgEAAxkDAAICBmsz27ksOncBW-8G1GqwmY_YI6bLAALGCAACpt6hRd0qTaNWHTxZPQQ"
     }
   }
 }
