@@ -1525,6 +1525,21 @@
       "type": "reel",
       "caption": "Why classical computers struggle to simulate large biomolecules.\n\nClassical algorithms scale exponentially when calculating quantum-mechanical interactions across large multi-subunit protein complexes. Even petascale supercomputers approximate electron correlation using density functional theory (DFT), which hits a computational ceiling when modeling transition states or catalytic mechanisms accurately.\n\nThe newly funded initiative under the Genesis Mission aims to bridge this gap by coupling quantum processing units (QPUs) with machine learning surrogates. Instead of running brute-force exact diagonalizations, hybrid quantum-classical algorithms like the Variational Quantum Eigensolver (VQE) can potentially map ground-state molecular energies with polynomial scaling. For bioinformaticians and computational chemists, this means transitioning from statistical approximations to exact quantum-level simulations of enzyme active sites.\n\nHow might quantum-accelerated simulations change how we approach de novo drug design in the next decade?\n\n\ud83d\udd17 https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/\n\nTag someone who'd want to see this.\n\n#QuantumComputing #ComputationalBiology #StructuralBiology",
       "file_id": "BAACAgEAAxkDAAICBmsz27ksOncBW-8G1GqwmY_YI6bLAALGCAACpt6hRd0qTaNWHTxZPQQ"
+    },
+    "2026-12-29-2142/card_1.png": {
+      "type": "card",
+      "caption": "Rejected and demoted for decades, her research later won a Nobel and saved millions\n\nKatalin Karik\u00f3 was rejected and demoted for years \u2014 her mRNA research later won the 2023 Nobel and helped save millions. Your hard season isn't the end. Tag someone who needs this \ud83d\udc47\n\nFollow @innovationthroughbiotech for more.\n\n#motivation #mrna #nobel",
+      "file_id": "AgACAgEAAxkDAAICB2s0KclepMHqhX8a-w5Zm4y1nn8xAAKaDGsbpt6pRT0VwDTcQdQ2AQADAgADdwADPQQ"
+    },
+    "2026-12-29-2142/card_2.png": {
+      "type": "card",
+      "caption": "Erasmus Mundus will fund a master's across multiple European universities \u2014 including bioinformatics\n\nErasmus Mundus Joint Masters fund a full degree studied across several European universities, with programmes in biotech and bioinformatics. Deadlines fall yearly. Tempted? \ud83d\udc47\n\n\ud83d\udd17 erasmus-mundus\n\nFollow @innovationthroughbiotech for more.\n\n#erasmusmundus #scholarship #bioinformatics",
+      "file_id": "AgACAgEAAxkDAAICCGs0Kcvj_K0buhi8ddXJjAoy3pBbAAKbDGsbpt6pRSs8JZuz5HJxAQADAgADdwADPQQ"
+    },
+    "2026-12-29-2142/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Standard culture media leaves over 50% of human gut bacteria in the dark.\n\nFor decades, microbiologists faced a stubborn bottleneck: the 'great plate count anomaly.' Many dominant human gut anaerobes refuse to grow on standard nutrient media because they depend on complex, cross-fed metabolites and strict redox potentials that traditional formulations fail to mimic. A recent study published in Nature addresses this by developing a comprehensive, broad-spectrum isolation strategy designed to capture previously uncultured taxa.\n\nBy systematically adjusting carbon sources, amino acid profiles, and growth factors to mirror the physiological niche of the distal colon, researchers successfully recovered novel strains that were previously only detected via metagenomic sequencing. This matters because 16S rRNA or shotgun sequencing only tells you *who* is there; it doesn't give you a living isolate to test for metabolic function, drug interactions, or live-biotherapeutic potential.\n\nIf you're working with anaerobic microbiology or metagenomic validation, how are you currently tackling the cultivation gap in your lab?\n\n\ud83d\udd17 https://www.nature.com/articles/s41522-026-01225-y\n\nTag someone who'd want to see this.\n\n#Microbiome #Microbiology #Metagenomics",
+      "file_id": "BAACAgEAAxkDAAICCWs0KfnFF1eT2FEhCgFPeYkTyxqYAAKyCgACpt6pRVSm12Xl7qgYPQQ"
     }
   }
 }
