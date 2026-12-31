@@ -1,8 +1,5 @@
 {
   "titles": [
-    "EMBO fellowships & practical courses",
-    "Turning human <span class='hl'>hair</span> into conductive EEG electrodes",
-    "AlphaFold solved protein structure, but it missed biology's real bottleneck.",
     "DAAD: fully-funded study in Germany",
     "How personal <span class='hl'>diagnosis</span> drives precision oncology research",
     "Programming cells like software",
@@ -119,6 +116,9 @@
     "Erasmus Mundus joint master's",
     "<span class='hl'>Phages</span> are viruses that hunt bacteria.",
     "DAAD: fully-funded study in Germany",
-    "Engineering plants to grow complex <span class='hl'>cancer drugs</span>"
+    "Engineering plants to grow complex <span class='hl'>cancer drugs</span>",
+    "Codon Optimization Trap",
+    "DAAD: fully-funded study in Germany",
+    "Why do we carry <span class='hl'>Neanderthal</span> DNA?"
   ]
 }
