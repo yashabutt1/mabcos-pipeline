@@ -1,8 +1,5 @@
 {
   "titles": [
-    "EMBO fellowships & practical courses",
-    "Scale up <span class='hl'>downstream processing</span> without losing yield",
-    "CRISPRi-seq Exposes Pneumococcal Weak Spots",
     "Erasmus Mundus joint master's",
     "Merging <span class='hl'>quantum computing</span> with biological AI",
     "iGEM: the world synthetic biology contest",
@@ -119,6 +116,9 @@
     "DAAD: fully-funded study in Germany",
     "Unlocking drought tolerance in <span class='hl'>wheat</span> genetics",
     "iGEM: the world synthetic biology contest",
-    "Why the next cochlear implants will be <span class='hl'>invisible</span>"
+    "Why the next cochlear implants will be <span class='hl'>invisible</span>",
+    "EMBO Postdoctoral Fellowships",
+    "EMBO fellowships & practical courses",
+    "Bacteria-powered computers solve complex problems <span class='hl'>simultaneously</span>"
   ]
 }
