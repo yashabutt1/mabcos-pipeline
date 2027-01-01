@@ -1635,6 +1635,16 @@
       "type": "reel",
       "caption": "Silicon has physical limits, but bacterial populations scale exponentially.\n\nResearchers are designing biological computers that leverage the massive parallel processing power of rapidly dividing bacteria. Unlike traditional von Neumann architecture, which processes sequential instructions through binary logic gates, biological computing models explore combinatorial problem spaces simultaneously by utilizing the sheer volume of cellular replication.\n\nIn these systems, DNA plasmids or metabolic pathways act as the functional logic operations. As the bacterial culture grows logarithmically during exponential phase, the physical hardware literally multiplies itself, providing an expanding computational matrix. This approach requires significantly less energy than conventional supercomputers for specific NP-hard problems, such as protein folding optimization and cryptographic key distribution.\n\nHow might scaling living wetware change our approach to bioinformatics bottlenecks?\n\n\ud83d\udd17 https://www.sciencedaily.com/releases/2026/12/261218221246.htm\n\nShare it with someone who'd find it useful.\n\n#SyntheticBiology #Biocomputing #Bioinformatics",
       "file_id": "BAACAgEAAxkDAAICHGs3flLoS7LtP-RzAQk07p-olYcsAALkCgAC0_-5RT0hD-JOFWnIPQQ"
+    },
+    "2027-01-01-1618/card_1.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAICHWs30fuZDRkb4BxLwtUt6iYKz_sRAALoDmsboCPBRWCo-PxnpXZQAQADAgADdwADPQQ"
+    },
+    "2027-01-01-1618/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Traditional DNA origami relies on static, flat 2D lattices or rigid 3D blocks.\n\nA recent study in Nature introduces a major shift in structural biology: the geometric design of DNA nanostructures using non-planar, curved helices. Instead of forcing rigid double-stranded DNA into flat lattices, this approach programs intrinsic curvature directly into the scaffold strand by altering twist angles and insertion-deletion patterns.\n\nFor bioengineers and structural biologists, this matters because cellular interfaces are inherently curved, dynamic, and complex. By mastering non-planar geometry, researchers can design custom macromolecular containers, membrane-spanning pores, and precisely shaped scaffolds for targeted drug delivery or enzyme encapsulation that mimic natural biological architecture.\n\nWhat structural biology tool or visualization software do you rely on most for modeling nucleic acids?\n\n\ud83d\udd17 https://www.nature.com/articles/s41565-026-02353-4\n\nTag someone who'd want to see this.\n\n#StructuralBiology #DNANanotechnology #Biochemistry",
+      "file_id": "BAACAgEAAxkDAAICHms30f0RaavyjFOdO08u-gzUT1snAAKzCQACoCPBRdj_ex5csQ2fPQQ"
     }
   }
 }
