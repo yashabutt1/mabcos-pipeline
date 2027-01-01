@@ -1645,6 +1645,21 @@
       "type": "reel",
       "caption": "Traditional DNA origami relies on static, flat 2D lattices or rigid 3D blocks.\n\nA recent study in Nature introduces a major shift in structural biology: the geometric design of DNA nanostructures using non-planar, curved helices. Instead of forcing rigid double-stranded DNA into flat lattices, this approach programs intrinsic curvature directly into the scaffold strand by altering twist angles and insertion-deletion patterns.\n\nFor bioengineers and structural biologists, this matters because cellular interfaces are inherently curved, dynamic, and complex. By mastering non-planar geometry, researchers can design custom macromolecular containers, membrane-spanning pores, and precisely shaped scaffolds for targeted drug delivery or enzyme encapsulation that mimic natural biological architecture.\n\nWhat structural biology tool or visualization software do you rely on most for modeling nucleic acids?\n\n\ud83d\udd17 https://www.nature.com/articles/s41565-026-02353-4\n\nTag someone who'd want to see this.\n\n#StructuralBiology #DNANanotechnology #Biochemistry",
       "file_id": "BAACAgEAAxkDAAICHms30f0RaavyjFOdO08u-gzUT1snAAKzCQACoCPBRdj_ex5csQ2fPQQ"
+    },
+    "2027-01-01-2133/card_1.png": {
+      "type": "card",
+      "caption": "A single 2012 paper turned gene editing into a programmable tool \u2014 and won a Nobel\n\nCRISPR-Cas9 (Doudna & Charpentier, 2012) turned gene editing into a programmable tool \u2014 and a Nobel. Gene-editing skills are now gold. Learning it?\n\nFollow @innovationthroughbiotech for more.\n\n#crispr #geneediting #biotechnology",
+      "file_id": "AgACAgEAAxkDAAICH2s4G8GMDMxfBexzCVzxxqhyeCAwAAICD2sboCPBRYr8bFfDVJOpAQADAgADdwADPQQ"
+    },
+    "2027-01-01-2133/card_2.png": {
+      "type": "card",
+      "caption": "Germany will fund your master's or PhD in biotech \u2014 tuition-free, with a living stipend\n\nDAAD funds thousands of international students in Germany each year, with real strength in the life sciences. Applications open annually. Would you study abroad if it were fully funded? \ud83d\udc47\n\n\ud83d\udd17 daad.de\n\nFollow @innovationthroughbiotech for more.\n\n#daad #scholarships #studyabroad",
+      "file_id": "AgACAgEAAxkDAAICHWs30fuZDRkb4BxLwtUt6iYKz_sRAALoDmsboCPBRWCo-PxnpXZQAQADAgADdwADPQQ"
+    },
+    "2027-01-01-2133/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Bulk sequencing averages out tissue complexity, hiding the exact cellular culprits behind IBD.\n\nWhen researchers analyze bulk RNA-seq from inflamed gut biopsies, they get an average expression profile of epithelial, stromal, and infiltrating immune cells combined. That means a cytokine spike from a rare T-cell subset can be entirely masked by an overwhelming background signal from structural cells. \n\nBy partnering to build a massive single-cell map, Immunai and the Crohn's & Colitis Foundation are leveraging high-throughput transcriptomics and mass cytometry to profile individual cells within the microenvironment. This isolates patient-specific cellular signatures, revealing which exact immune cell phenotypes drive tissue destruction versus tissue repair in Crohn's disease and ulcerative colitis.\n\nFor computational biologists and translational researchers, such datasets are goldmines for identifying novel drug targets and predicting patient response to targeted biologics. How do you usually handle batch effects when integrating multi-donor single-cell RNA-seq datasets?\n\n\ud83d\udd17 https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/\n\nTag someone who'd want to see this.\n\n#SingleCellSeq #Bioinformatics #Immunology",
+      "file_id": "BAACAgEAAxkDAAICIWs4G8VHwoNygG1QLVwGh0K9igABRAAC0wkAAqAjwUWjMF0mjhWg3z0E"
     }
   }
 }
