@@ -1660,6 +1660,26 @@
       "type": "reel",
       "caption": "Bulk sequencing averages out tissue complexity, hiding the exact cellular culprits behind IBD.\n\nWhen researchers analyze bulk RNA-seq from inflamed gut biopsies, they get an average expression profile of epithelial, stromal, and infiltrating immune cells combined. That means a cytokine spike from a rare T-cell subset can be entirely masked by an overwhelming background signal from structural cells. \n\nBy partnering to build a massive single-cell map, Immunai and the Crohn's & Colitis Foundation are leveraging high-throughput transcriptomics and mass cytometry to profile individual cells within the microenvironment. This isolates patient-specific cellular signatures, revealing which exact immune cell phenotypes drive tissue destruction versus tissue repair in Crohn's disease and ulcerative colitis.\n\nFor computational biologists and translational researchers, such datasets are goldmines for identifying novel drug targets and predicting patient response to targeted biologics. How do you usually handle batch effects when integrating multi-donor single-cell RNA-seq datasets?\n\n\ud83d\udd17 https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/\n\nTag someone who'd want to see this.\n\n#SingleCellSeq #Bioinformatics #Immunology",
       "file_id": "BAACAgEAAxkDAAICIWs4G8VHwoNygG1QLVwGh0K9igABRAAC0wkAAqAjwUWjMF0mjhWg3z0E"
+    },
+    "2027-01-02-0941/card_1.png": {
+      "type": "card",
+      "caption": "Most farms still can't test their own soil \u2014 and the labs barely exist\n\nSoil & water testing is a recurring, real need with few local labs. Low-ish startup cost, steady customers. Would you run one?\n\nTag someone who'd want to see this.\n\n#biotechnology #agritech #startup",
+      "file_id": "AgACAgEAAxkDAAICIms4xmSFHcbw45tWSqMW-_vNzN4JAAL5DGsboCPJRf2ejcsSZS11AQADAgADdwADPQQ"
+    },
+    "2027-01-02-0941/card_2.png": {
+      "type": "card",
+      "caption": "EMBO funds research visits, fellowships and hands-on courses in molecular biology\n\nEMBO supports life-science researchers with fellowships, funded research visits and intensive practical courses. Many open on a rolling basis. Which technique would you train in? \ud83d\udc47\n\n\ud83d\udd17 embo.org\n\nFollow @innovationthroughbiotech for more.\n\n#embo #fellowship #molecularbiology",
+      "file_id": "AgACAgEAAxkDAAICG2s3flBP3_b4UGHRif7vidjXf_eqAALNDGsb0_-5Rbmec_tIbmxLAQADAgADdwADPQQ"
+    },
+    "2027-01-02-0941/reels/reel_1.mp4": {
+      "type": "reel",
+      "caption": "Intrinsically disordered regions lack fixed 3D structures, making them prone to unregulated aggregation if left unconstrained.\n\nRecent structural and transcriptomic analyses published in *Nature* reveal that the 3\u2032 untranslated region (3\u2032 UTR) of an mRNA molecule does much more than regulate stability or translation efficiency\u2014it acts as a spatial zip code that keeps these chaotic protein domains in check. By tethering mRNA transcripts to specific subcellular compartments before translation occurs, cells prevent newly synthesized proteins with high intrinsic disorder from undergoing runaway phase separation.\n\nWhen 3\u2032 UTR localization signals are disrupted, proteins with low-complexity domains often mislocalize, accumulating into pathological condensates rather than functional biomolecular condensates. This highlights how post-transcriptional regulation directly dictates proteome homeostasis at the biophysical level.\n\nHow does subcellular mRNA localization influence local translation kinetics in your current research model?\n\n\ud83d\udd17 https://www.nature.com/articles/s41392-026-03162-w\n\nTag someone who'd want to see this.\n\n#Biochemistry #MolecularBiology #RNA",
+      "file_id": "BAACAgEAAxkDAAICJGs4xmf96eSXjvi3RzQRoN0YDTYJAAJPCQACoCPJReLMJFRsFLicPQQ"
+    },
+    "2027-01-02-0941/products/1328915360": {
+      "type": "product",
+      "fb_message": "\ud83d\udcda A Crack in Creation \u2014 The Gene-Editing Revolution (Doudna) \u2014 Worth a spot on your shelf if this is your field \ud83d\udc47\n\nTag someone who'd want to see this.\n\nAs an Amazon Associate, MABCOS earns from qualifying purchases.",
+      "url": "https://www.amazon.com/dp/1328915360/?tag=ynb0ec-20"
     }
   }
 }
